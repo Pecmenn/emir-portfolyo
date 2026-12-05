@@ -819,8 +819,8 @@
         {
           "kind": "photo",
           "src": "/images/snack-pack/sahne/ui-ads.webp",
-          "width": 85,
-          "height": 85,
+          "width": 145,
+          "height": 146,
           "box": [
             660,
             150,
@@ -855,8 +855,8 @@
         {
           "kind": "photo",
           "src": "/images/snack-pack/sahne/ui-ayar.webp",
-          "width": 86,
-          "height": 85,
+          "width": 147,
+          "height": 147,
           "box": [
             776,
             150,
@@ -891,8 +891,8 @@
         {
           "kind": "photo",
           "src": "/images/snack-pack/sahne/ui-yeniden.webp",
-          "width": 85,
-          "height": 85,
+          "width": 146,
+          "height": 147,
           "box": [
             892,
             150,
@@ -927,8 +927,8 @@
         {
           "kind": "photo",
           "src": "/images/snack-pack/sahne/ui-kapat.webp",
-          "width": 85,
-          "height": 85,
+          "width": 146,
+          "height": 146,
           "box": [
             1008,
             150,
@@ -963,8 +963,8 @@
         {
           "kind": "photo",
           "src": "/images/snack-pack/sahne/ui-miknatis.webp",
-          "width": 76,
-          "height": 79,
+          "width": 230,
+          "height": 238,
           "box": [
             664,
             280,
@@ -999,8 +999,8 @@
         {
           "kind": "photo",
           "src": "/images/snack-pack/sahne/ui-kurabiye.webp",
-          "width": 76,
-          "height": 78,
+          "width": 230,
+          "height": 238,
           "box": [
             780,
             280,
@@ -1035,8 +1035,8 @@
         {
           "kind": "photo",
           "src": "/images/snack-pack/sahne/ui-cizgi.webp",
-          "width": 76,
-          "height": 78,
+          "width": 230,
+          "height": 237,
           "box": [
             896,
             280,
@@ -1071,8 +1071,8 @@
         {
           "kind": "photo",
           "src": "/images/snack-pack/sahne/ui-kes.webp",
-          "width": 76,
-          "height": 79,
+          "width": 230,
+          "height": 237,
           "box": [
             1012,
             280,
@@ -1107,8 +1107,8 @@
         {
           "kind": "photo",
           "src": "/images/snack-pack/sahne/ui-cubuk.webp",
-          "width": 139,
-          "height": 55,
+          "width": 311,
+          "height": 114,
           "box": [
             660,
             412,
@@ -1143,8 +1143,8 @@
         {
           "kind": "photo",
           "src": "/images/snack-pack/sahne/ui-yildiz-kucuk.webp",
-          "width": 41,
-          "height": 40,
+          "width": 120,
+          "height": 115,
           "box": [
             856,
             422,
@@ -1175,8 +1175,8 @@
         {
           "kind": "photo",
           "src": "/images/snack-pack/sahne/ui-murekkep.webp",
-          "width": 32,
-          "height": 32,
+          "width": 100,
+          "height": 100,
           "box": [
             928,
             427,
@@ -1207,8 +1207,8 @@
         {
           "kind": "photo",
           "src": "/images/snack-pack/sahne/ui-ok.webp",
-          "width": 27,
-          "height": 33,
+          "width": 84,
+          "height": 108,
           "box": [
             992,
             424,
@@ -1239,8 +1239,8 @@
         {
           "kind": "photo",
           "src": "/images/snack-pack/sahne/ui-muzik.webp",
-          "width": 37,
-          "height": 37,
+          "width": 77,
+          "height": 76,
           "box": [
             1050,
             425,
@@ -1271,8 +1271,8 @@
         {
           "kind": "photo",
           "src": "/images/snack-pack/sahne/yildiz-krem.webp",
-          "width": 101,
-          "height": 97,
+          "width": 280,
+          "height": 268,
           "box": [
             660,
             522,
@@ -1307,8 +1307,8 @@
         {
           "kind": "photo",
           "src": "/images/snack-pack/sahne/yildiz-krem-kirik.webp",
-          "width": 100,
-          "height": 97,
+          "width": 280,
+          "height": 269,
           "box": [
             785,
             522,
@@ -1343,8 +1343,8 @@
         {
           "kind": "photo",
           "src": "/images/snack-pack/sahne/yildiz-kirmizi.webp",
-          "width": 101,
-          "height": 96,
+          "width": 280,
+          "height": 268,
           "box": [
             910,
             522,
@@ -1379,8 +1379,8 @@
         {
           "kind": "photo",
           "src": "/images/snack-pack/sahne/yildiz-kirmizi-kirik.webp",
-          "width": 100,
-          "height": 96,
+          "width": 280,
+          "height": 269,
           "box": [
             1035,
             522,
@@ -1415,8 +1415,8 @@
         {
           "kind": "photo",
           "src": "/images/snack-pack/sahne/ui-panel.webp",
-          "width": 308,
-          "height": 464,
+          "width": 780,
+          "height": 1184,
           "box": [
             1212,
             150,
@@ -1447,8 +1447,8 @@
         {
           "kind": "photo",
           "src": "/images/snack-pack/sahne/ui-kurdele.webp",
-          "width": 249,
-          "height": 67,
+          "width": 880,
+          "height": 221,
           "box": [
             1194,
             272,
@@ -1490,8 +1490,8 @@
         {
           "kind": "glow",
           "box": [
-            600,
-            40,
+            620,
+            -60,
             1000
           ],
           "color": "#EDCF9F80",
@@ -1546,9 +1546,9 @@
           "width": 587,
           "height": 640,
           "box": [
-            600,
-            505,
-            230
+            787,
+            84,
+            266
           ],
           "z": 3,
           "origin": [
@@ -1585,9 +1585,9 @@
           "kind": "text",
           "face": "Fredoka",
           "box": [
-            600,
-            790,
-            230
+            760,
+            388,
+            320
           ],
           "align": "center",
           "at": [
@@ -1608,9 +1608,9 @@
           "width": 662,
           "height": 640,
           "box": [
-            832,
-            514,
-            250
+            1170,
+            84,
+            300
           ],
           "z": 3,
           "origin": [
@@ -1647,9 +1647,9 @@
           "kind": "text",
           "face": "Fredoka",
           "box": [
-            832,
-            790,
-            250
+            1160,
+            388,
+            320
           ],
           "align": "center",
           "at": [
@@ -1670,9 +1670,9 @@
           "width": 686,
           "height": 640,
           "box": [
-            1078,
-            512,
-            256
+            764,
+            464,
+            311
           ],
           "z": 3,
           "origin": [
@@ -1709,9 +1709,9 @@
           "kind": "text",
           "face": "Fredoka",
           "box": [
-            1078,
-            790,
-            256
+            760,
+            768,
+            320
           ],
           "align": "center",
           "at": [
@@ -1732,9 +1732,9 @@
           "width": 685,
           "height": 640,
           "box": [
-            1322,
-            512,
-            256
+            1165,
+            464,
+            310
           ],
           "z": 3,
           "origin": [
@@ -1771,9 +1771,9 @@
           "kind": "text",
           "face": "Fredoka",
           "box": [
-            1322,
-            790,
-            256
+            1160,
+            768,
+            320
           ],
           "align": "center",
           "at": [
@@ -3502,8 +3502,8 @@
         {
           "kind": "photo",
           "src": "/images/snack-pack/sahne/yildiz-krem.webp",
-          "width": 101,
-          "height": 97,
+          "width": 280,
+          "height": 268,
           "box": [
             1008,
             82,
@@ -3535,8 +3535,8 @@
         {
           "kind": "photo",
           "src": "/images/snack-pack/sahne/yildiz-krem.webp",
-          "width": 101,
-          "height": 97,
+          "width": 280,
+          "height": 268,
           "box": [
             1102,
             50,
@@ -3568,8 +3568,8 @@
         {
           "kind": "photo",
           "src": "/images/snack-pack/sahne/yildiz-krem.webp",
-          "width": 101,
-          "height": 97,
+          "width": 280,
+          "height": 268,
           "box": [
             1216,
             82,
