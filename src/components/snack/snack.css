@@ -1,0 +1,205 @@
+/* Snack Pack oynanabilir bölümünün arayüzü. Renkler oyunun hamurdan bitter çikolataya giden paletinden,
+   yazı oyunun yuvarlak harfli yazısına (Marvin Round) yakın Fredoka. Bölüm sonu kartı ve düğmeler oyunun
+   UI kitinden kesilen parçalarla (public/images/snack-pack/sahne) kurulur. */
+
+.sp {
+  --hamur: #edcf9f;
+  --hamur-2: #e9c58a;
+  --kabuk: #d8a15b;
+  --turuncu: #e06e30;
+  --kiremit: #b34214;
+  --kakao: #7f341c;
+  --bitter: #551d0b;
+  --zemin: #2b1108;
+  display: flex;
+  height: 100%;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  font-family: 'Fredoka', ui-rounded, system-ui, sans-serif;
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.sp-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 652 / 1160;
+  overflow: hidden;
+  border-radius: 11.5% / 6.5%;
+  box-shadow:
+    0 50px 90px -40px rgba(0, 0, 0, 0.75),
+    0 0 0 1px rgba(237, 207, 159, 0.08);
+}
+
+.sp-hint {
+  pointer-events: none;
+  position: absolute;
+  inset-inline: 0;
+  top: 17%;
+  display: flex;
+  justify-content: center;
+}
+.sp-hint span {
+  border-radius: 999px;
+  background: rgba(43, 17, 8, 0.84);
+  padding: 0.5em 1.05em;
+  color: var(--hamur);
+  box-shadow: 0 10px 24px -12px rgba(0, 0, 0, 0.6);
+}
+
+.sp-dim {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: rgba(43, 17, 8, 0.5);
+  backdrop-filter: blur(2px);
+  animation: sp-fade 0.35s ease-out both;
+}
+
+/* Bölüm sonu kartı: kedi kulaklı bisküvi panel, üstünde çikolata kurdele, yıldızlar ve sonuç */
+.sp-card {
+  position: relative;
+  aspect-ratio: 308 / 464;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  color: var(--bitter);
+  animation: sp-pop 0.55s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+.sp-card-bg {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  width: 100%;
+  filter: drop-shadow(0 24px 30px rgba(0, 0, 0, 0.45));
+}
+.sp-card > :not(.sp-card-bg) {
+  position: relative;
+}
+.sp-ribbon {
+  display: grid;
+  width: 112%;
+  place-items: center;
+}
+.sp-ribbon > * {
+  grid-area: 1 / 1;
+}
+.sp-ribbon img {
+  width: 100%;
+}
+.sp-ribbon span {
+  margin-top: -6%;
+  color: var(--hamur);
+  text-shadow: 0 2px 0 rgba(43, 17, 8, 0.45);
+  white-space: nowrap;
+}
+.sp-stars {
+  display: flex;
+  align-items: flex-end;
+}
+.sp-stars img:not(.is-won) {
+  opacity: 0.55;
+}
+.sp-stars img.is-won {
+  animation: sp-star 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+.sp-result {
+  max-width: 82%;
+  font-weight: 600;
+}
+
+/* Bisküvi düğme: hamur rengi gövde, altında pişmiş kenar */
+.sp-btn {
+  min-height: 44px;
+  border-radius: 999px;
+  background: var(--hamur);
+  padding: 0.55em 1.25em;
+  color: var(--bitter);
+  font-size: var(--sp-fs, 1rem);
+  font-weight: 600;
+  white-space: nowrap;
+  box-shadow:
+    inset 0 -0.22em 0 var(--kabuk),
+    0 0 0 2px var(--kakao),
+    0 12px 22px -12px rgba(0, 0, 0, 0.6);
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease;
+}
+.sp-btn:active {
+  transform: translateY(1px) scale(0.98);
+}
+.sp-btn:disabled {
+  pointer-events: none;
+  opacity: 0.4;
+}
+/* Krem kartın üstünde: bitter çikolata düğme */
+.sp-btn-choc {
+  background: var(--bitter);
+  color: var(--hamur);
+  box-shadow:
+    inset 0 -0.22em 0 var(--zemin),
+    0 10px 18px -10px rgba(43, 17, 8, 0.7);
+}
+.sp-btn-ghost {
+  background: transparent;
+  color: var(--hamur);
+  box-shadow: inset 0 0 0 2px rgba(237, 207, 159, 0.45);
+}
+@media (hover: hover) and (pointer: fine) {
+  .sp-btn:hover {
+    transform: translateY(-2px);
+  }
+  .sp-btn-ghost:hover {
+    box-shadow: inset 0 0 0 2px var(--hamur);
+  }
+}
+
+/* Düğmeler tek satırda kalır; dar sahnede telefonun iki yanına taşabilir (sahne çalışma alanı daha geniş) */
+.sp-actions {
+  display: flex;
+  width: max-content;
+  justify-content: center;
+}
+
+.sp-exit {
+  position: absolute;
+  right: 4%;
+  top: 3.2%;
+  display: grid;
+  height: 44px;
+  width: 44px;
+  place-items: center;
+}
+.sp-exit img {
+  height: 100%;
+  width: 100%;
+}
+
+@keyframes sp-fade {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes sp-pop {
+  from {
+    opacity: 0;
+    transform: translateY(24px) scale(0.86);
+  }
+}
+@keyframes sp-star {
+  from {
+    opacity: 0;
+    transform: scale(0.3) rotate(-25deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sp-dim,
+  .sp-card,
+  .sp-stars img.is-won {
+    animation: none;
+  }
+}

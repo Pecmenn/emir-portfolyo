@@ -1,15 +1,16 @@
 import Matter from 'matter-js';
 import { useEffect, useRef, useState } from 'react';
-import { ui } from '../content';
-import { useLang } from '../lib/i18n';
-import { reducedMotion } from '../lib/scroll';
-import { Words } from './Reveal';
+import { ui } from '../../content';
+import { useLang } from '../../lib/i18n';
+import { reducedMotion } from '../../lib/scroll';
+import './snack.css';
 
-// Snack Pack'in 4. bölümü sayfada oynanır. Sahne, bölümün gerçek ekran görüntüsüdür; borular ve kumbara görüntüdeki
+// Snack Pack'in 4. bölümü proje sayfasında, bir sahnenin canlı katmanı olarak oynanır (bkz. SnackLive). Sahne, bölümün gerçek ekran görüntüsüdür; borular ve kumbara görüntüdeki
 // yerlerine oturan görünmez fizik cisimleridir. Ziyaretçi sınırlı mürekkeple çizgi çizer, kurabiyeleri bırakır;
 // kumbaraya girenler sayılır, yıldız çubuğu dolar. Fizik dünyası görüntünün doğal pikselleriyle (652×1160) kurulur,
 // tuval her karede bu ölçekten ekrana çizilir. Dokunmatik ekranda sayfa kaydırması engellenmesin diye oyun
-// önce "Oynamak için dokun" ile açılır.
+// önce "Oynamak için dokun" ile açılır. Oyunun üstündeki arayüz (ipucu, bölüm sonu kartı, düğmeler) oyunun kendi
+// UI kitinden kesilen parçalarla çizilir; ölçüler sahne birimindedir (--u), w katmanın genişliğidir.
 
 const { Engine, Bodies, Body, Composite, Events } = Matter;
 
@@ -18,6 +19,7 @@ const H = 1160;
 const LEVEL = '/images/snack-pack/bolum/04.webp';
 // Kurabiyeler asset sayfasından yuvarlak kesilir (merkezler doğal piksel, yarıçap 29)
 const SHEET = '/images/snack-pack/04.webp';
+const KIT = '/images/snack-pack/sahne';
 const SPRITES: [number, number][] = [
   [108, 89], [195, 89], [280, 89], [505, 89], [586, 89], [665, 89],
   [145, 164], [232, 164], [319, 164], [462, 164], [549, 164], [639, 164],
@@ -78,8 +80,8 @@ function loadFont() {
   return document.fonts?.load('600 24px Fredoka').catch(() => undefined);
 }
 
-export default function SnackPackGame({ title, text }: { title: string; text: string }) {
-  const { t, lang } = useLang();
+export default function SnackGame({ w }: { w: number }) {
+  const { t } = useLang();
   const stageRef = useRef<HTMLDivElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const touch = typeof window !== 'undefined' && window.matchMedia('(hover: none)').matches;
@@ -388,13 +390,27 @@ export default function SnackPackGame({ title, text }: { title: string; text: st
       }
     };
 
-    // Döngü yalnızca sahne ekrandayken çalışır
+    // Döngü yalnızca sahne ekrandayken çalışır. Fizik, ekranın yenileme hızından bağımsız olarak saniyede 60 adım
+    // ilerler (30 Hz ekranda yavaşlamaz, 120 Hz ekranda hızlanmaz); geride kalınca en fazla 4 adım yetişir
+    const STEP = 1000 / 60;
     let visible = false;
     let raf = 0;
-    const loop = () => {
+    let last = 0;
+    let acc = 0;
+    const loop = (now: number) => {
       raf = requestAnimationFrame(loop);
-      if (!visible || document.hidden) return;
-      step();
+      if (!visible || document.hidden) {
+        last = 0;
+        return;
+      }
+      acc += last ? Math.min(100, now - last) : STEP;
+      last = now;
+      let n = 0;
+      for (; acc >= STEP && n < 4; n++) {
+        step();
+        acc -= STEP;
+      }
+      if (n === 4) acc = 0;
       draw();
     };
     const io = new IntersectionObserver(([entry]) => {
@@ -439,75 +455,68 @@ export default function SnackPackGame({ title, text }: { title: string; text: st
   }, []);
 
   const resultText = t(ui.game.result).replace('{n}', String(result.collected)).replace('{total}', String(TOTAL));
+  // Arayüz ölçüleri masaüstündeki 430 birimlik sahneye göre verilir, dar sahnede orantılı küçülür
+  const k = w / 430;
+  const S = (n: number, min = 0) => `max(${min}px, calc(var(--u) * ${(n * k).toFixed(2)}))`;
 
   return (
-    <section className="gutter grid items-center gap-[4vh] py-[8vh] lg:grid-cols-12 lg:gap-8">
-      <div className="lg:col-span-4 lg:row-start-1 lg:self-end">
-        {title.trim() && <Words key={`h-${lang}`} as="h2" text={title} className="display text-[clamp(2rem,3.4vw,5rem)] leading-[1.02]" />}
-        {text.trim() && <Words key={`p-${lang}`} text={text} className="mt-[2vh] max-w-md text-[clamp(1rem,1.1vw,1.5rem)] font-medium leading-snug opacity-75" />}
-      </div>
-
-      <div className="flex justify-center lg:col-span-8 lg:col-start-5 lg:row-span-2 lg:row-start-1">
-        {/* Köşe yuvarlaklığı görüntüdeki telefon çerçevesine uyar (yaklaşık 75 px: genişliğin %11,5'i, yüksekliğin %6,5'i) */}
-        <div
-          ref={stageRef}
-          // Telefonda sahne, altındaki düğmelerle birlikte tek ekrana sığacak kadar kısa tutulur
-          className="relative aspect-[652/1160] h-[min(70svh,46rem)] max-w-full lg:h-[min(82svh,46rem)] overflow-hidden rounded-[11.5%/6.5%] shadow-[0_40px_80px_-40px_rgba(0,0,0,0.5)]"
-        >
-          <canvas
-            ref={canvasRef}
-            role="img"
-            aria-label={t(ui.game.stage)}
-            className={`absolute inset-0 h-full w-full select-none ${active ? 'cursor-crosshair' : ''}`}
-            style={{ touchAction: active ? 'none' : 'pan-y' }}
-          />
-          {active && phase === 'ready' && (!drawn || inkOut) && (
-            <p className="pointer-events-none absolute inset-x-0 top-[17%] flex justify-center">
-              <span className="rounded-full bg-ink/75 px-4 py-2 text-sm font-semibold text-paper backdrop-blur-sm">
-                {t(inkOut ? ui.game.noInk : ui.game.hint)}
-              </span>
-            </p>
-          )}
-          {phase === 'done' && (
-            <div className="absolute inset-0 grid place-items-center bg-ink/45 p-6 backdrop-blur-[2px]">
-              <div className="rounded-3xl bg-paper px-7 py-6 text-center text-ink shadow-xl">
-                <p aria-hidden className="text-3xl tracking-widest">
-                  {[0, 1, 2].map((i) => (
-                    <span key={i} className={i < result.stars ? 'text-accent' : 'text-ink/15'}>
-                      ★
-                    </span>
-                  ))}
-                </p>
-                <p className="mt-2 font-semibold">{resultText}</p>
-                <button type="button" onClick={() => api.current?.restart()} className="pill mt-4 min-h-11 border-ink bg-ink px-5 py-2.5 text-paper hover:bg-transparent hover:text-ink">
-                  {t(ui.game.again)}
-                </button>
+    <div className="sp" style={{ ['--sp-fs' as string]: S(17, 14) }}>
+      {/* Köşe yuvarlaklığı görüntüdeki telefon çerçevesine uyar (yaklaşık 75 px: genişliğin %11,5'i, yüksekliğin %6,5'i) */}
+      <div ref={stageRef} className="sp-stage">
+        <canvas
+          ref={canvasRef}
+          role="img"
+          aria-label={t(ui.game.stage)}
+          className={`absolute inset-0 h-full w-full select-none ${active ? 'cursor-crosshair' : ''}`}
+          style={{ touchAction: active ? 'none' : 'pan-y' }}
+        />
+        {active && phase === 'ready' && (!drawn || inkOut) && (
+          <p className="sp-hint" style={{ fontSize: S(15, 13) }}>
+            <span>{t(inkOut ? ui.game.noInk : ui.game.hint)}</span>
+          </p>
+        )}
+        {phase === 'done' && (
+          <div className="sp-dim">
+            <div className="sp-card" style={{ width: S(300) }}>
+              <img src={`${KIT}/ui-panel.webp`} alt="" draggable={false} className="sp-card-bg" />
+              <div className="sp-ribbon" style={{ marginTop: S(118), fontSize: S(21, 14) }}>
+                <img src={`${KIT}/ui-kurdele.webp`} alt="" draggable={false} />
+                <span>{t(ui.game.done)}</span>
               </div>
+              <p className="sp-stars" aria-label={`${result.stars}/3`} style={{ gap: S(6), marginTop: S(14) }}>
+                {[0, 1, 2].map((i) => (
+                  <img
+                    key={i}
+                    src={`${KIT}/${i < result.stars ? 'yildiz-kirmizi' : 'yildiz-krem-kirik'}.webp`}
+                    alt=""
+                    draggable={false}
+                    className={i < result.stars ? 'is-won' : ''}
+                    style={{ width: S(i === 1 ? 74 : 62), animationDelay: `${0.25 + i * 0.18}s` }}
+                  />
+                ))}
+              </p>
+              <p className="sp-result" style={{ fontSize: S(18, 13), marginTop: S(12) }}>
+                {resultText}
+              </p>
+              <button type="button" onClick={() => api.current?.restart()} className="sp-btn sp-btn-choc" style={{ marginTop: S(18), fontSize: S(17, 14) }}>
+                {t(ui.game.again)}
+              </button>
             </div>
-          )}
-          {!active && (
-            <button
-              type="button"
-              onClick={() => setActive(true)}
-              className="absolute inset-0 grid place-items-center bg-ink/35 backdrop-blur-[1px]"
-            >
-              <span className="pill min-h-11 border-paper bg-paper px-5 py-2.5 text-base font-semibold text-ink">{t(ui.game.tap)}</span>
-            </button>
-          )}
-          {active && touch && (
-            <button
-              type="button"
-              onClick={() => setActive(false)}
-              aria-label={t(ui.game.exit)}
-              className="absolute right-[4%] top-[3.2%] grid h-11 w-11 place-items-center rounded-full bg-ink/70 text-lg text-paper"
-            >
-              ×
-            </button>
-          )}
-        </div>
+          </div>
+        )}
+        {!active && (
+          <button type="button" onClick={() => setActive(true)} className="sp-dim">
+            <span className="sp-btn">{t(ui.game.tap)}</span>
+          </button>
+        )}
+        {active && touch && (
+          <button type="button" onClick={() => setActive(false)} aria-label={t(ui.game.exit)} className="sp-exit">
+            <img src={`${KIT}/ui-kapat.webp`} alt="" draggable={false} />
+          </button>
+        )}
       </div>
 
-      <div className="flex flex-wrap gap-3 max-lg:justify-center lg:col-span-4 lg:row-start-2 lg:self-start">
+      <div className="sp-actions" style={{ marginTop: S(20), gap: S(10) }}>
         <button
           type="button"
           onClick={() => {
@@ -515,14 +524,14 @@ export default function SnackPackGame({ title, text }: { title: string; text: st
             api.current?.release();
           }}
           disabled={phase !== 'ready'}
-          className="pill min-h-11 border-ink bg-ink px-5 py-2.5 text-base text-paper hover:bg-transparent hover:text-ink disabled:pointer-events-none disabled:opacity-40"
+          className="sp-btn"
         >
           {t(ui.game.release)} <span aria-hidden>↓</span>
         </button>
-        <button type="button" onClick={() => api.current?.restart()} className="pill min-h-11 border-ink px-5 py-2.5 text-base hover:bg-ink hover:text-paper">
+        <button type="button" onClick={() => api.current?.restart()} className="sp-btn sp-btn-ghost">
           {t(ui.game.restart)}
         </button>
       </div>
-    </section>
+    </div>
   );
 }

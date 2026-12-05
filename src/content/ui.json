@@ -154,6 +154,10 @@
       "tr": "Oyundan çık",
       "en": "Exit the game"
     },
+    "done": {
+      "tr": "Bölüm bitti!",
+      "en": "Level complete!"
+    },
     "result": {
       "tr": "{n}/{total} kurabiye kumbarada",
       "en": "{n}/{total} cookies in the bank"

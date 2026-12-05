@@ -144,9 +144,3461 @@
       "image": "/images/snack-pack/06.webp"
     }
   ],
-  "canvas": "#ECECEC",
+  "canvas": "#050B1E",
   "featured": true,
   "areas": [
     "design"
+  ],
+  "sceneFont": "Fredoka:wght@400;500;600;700",
+  "scenes": [
+    {
+      "length": 230,
+      "mlength": 220,
+      "bg": "#050B1E",
+      "layers": [
+        {
+          "kind": "photo",
+          "full": true,
+          "src": "/images/snack-pack/cover.webp",
+          "width": 2560,
+          "height": 1440,
+          "focus": [
+            0.92,
+            0.5
+          ],
+          "origin": [
+            1800,
+            1000
+          ],
+          "motion": {
+            "from": [
+              0,
+              0,
+              0,
+              1.1,
+              1
+            ],
+            "to": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": -0.6,
+            "end": 0.7
+          },
+          "m": {
+            "focus": [
+              0.71,
+              0.5
+            ],
+            "origin": [
+              1750,
+              1080
+            ]
+          }
+        },
+        {
+          "kind": "scrim",
+          "color": "#050B1E",
+          "side": "left",
+          "m": {
+            "side": "top"
+          }
+        },
+        {
+          "kind": "text",
+          "face": "Fredoka",
+          "box": [
+            100,
+            176,
+            620
+          ],
+          "at": [
+            -0.25
+          ],
+          "kicker": {
+            "tr": "Mobil oyun · 2025",
+            "en": "Mobile game · 2025"
+          },
+          "accent": "#E06E30",
+          "title": {
+            "tr": "Çizgiyi sen çek,\ngerisini fizik\nhalleder.",
+            "en": "You draw the line.\nPhysics does\nthe rest."
+          },
+          "size": 80,
+          "text": {
+            "tr": "Snack Pack: Cookies Rush’ta ekrana çizdiğin çizgiler kurabiyelere yol oluyor. Gerçek fizikle yuvarlanan kurabiyeleri engellerin arasından kumbaraya ulaştırıyorsun.",
+            "en": "In Snack Pack: Cookies Rush, the lines you draw become paths for the cookies. They tumble with real physics, and you guide them past the obstacles into the piggy bank."
+          },
+          "m": {
+            "box": [
+              24,
+              22,
+              352
+            ],
+            "size": 38,
+            "text": {
+              "tr": "",
+              "en": ""
+            }
+          }
+        },
+        {
+          "kind": "steps",
+          "box": [
+            100,
+            770,
+            520
+          ],
+          "at": [
+            0.1,
+            0.36,
+            0.62
+          ],
+          "labels": [
+            {
+              "tr": "Çiz",
+              "en": "Draw"
+            },
+            {
+              "tr": "Bırak",
+              "en": "Release"
+            },
+            {
+              "tr": "Topla",
+              "en": "Collect"
+            }
+          ],
+          "m": {
+            "box": [
+              24,
+              228,
+              352
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "length": 170,
+      "mlength": 160,
+      "bg": "#2B1108",
+      "layers": [
+        {
+          "kind": "glow",
+          "box": [
+            820,
+            -200,
+            1000
+          ],
+          "color": "#E06E302E",
+          "m": {
+            "box": [
+              -180,
+              260,
+              720
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/sahne/kurabiye-01.webp",
+          "width": 71,
+          "height": 72,
+          "box": [
+            96,
+            110,
+            74
+          ],
+          "z": 1,
+          "motion": {
+            "from": [
+              0,
+              -520,
+              -130,
+              1,
+              1
+            ],
+            "to": [
+              0,
+              0,
+              10,
+              1,
+              1
+            ],
+            "start": -0.75,
+            "end": 0.05,
+            "out": {
+              "to": [
+                0,
+                220,
+                70,
+                1,
+                0
+              ],
+              "start": 0.7,
+              "end": 0.98
+            }
+          },
+          "m": {
+            "box": [
+              312,
+              54,
+              52
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/sahne/kurabiye-06.webp",
+          "width": 71,
+          "height": 72,
+          "box": [
+            430,
+            96,
+            58
+          ],
+          "z": 1,
+          "motion": {
+            "from": [
+              0,
+              -520,
+              -160,
+              1,
+              1
+            ],
+            "to": [
+              0,
+              0,
+              -20,
+              1,
+              1
+            ],
+            "start": -0.7,
+            "end": 0.1,
+            "out": {
+              "to": [
+                0,
+                220,
+                40,
+                1,
+                0
+              ],
+              "start": 0.75,
+              "end": 1.03
+            }
+          },
+          "m": {
+            "box": [
+              40,
+              84,
+              40
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/sahne/kurabiye-04.webp",
+          "width": 93,
+          "height": 91,
+          "box": [
+            1196,
+            104,
+            86
+          ],
+          "z": 1,
+          "motion": {
+            "from": [
+              0,
+              -520,
+              -125,
+              1,
+              1
+            ],
+            "to": [
+              0,
+              0,
+              15,
+              1,
+              1
+            ],
+            "start": -0.73,
+            "end": 0.07,
+            "out": {
+              "to": [
+                0,
+                220,
+                75,
+                1,
+                0
+              ],
+              "start": 0.72,
+              "end": 1
+            }
+          },
+          "m": {
+            "box": [
+              300,
+              560,
+              60
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/sahne/kurabiye-09.webp",
+          "width": 71,
+          "height": 72,
+          "box": [
+            1470,
+            330,
+            64
+          ],
+          "z": 1,
+          "motion": {
+            "from": [
+              0,
+              -520,
+              -145,
+              1,
+              1
+            ],
+            "to": [
+              0,
+              0,
+              -5,
+              1,
+              1
+            ],
+            "start": -0.67,
+            "end": 0.13,
+            "out": {
+              "to": [
+                0,
+                220,
+                55,
+                1,
+                0
+              ],
+              "start": 0.7799999999999999,
+              "end": 1.06
+            }
+          },
+          "m": {
+            "box": [
+              34,
+              600,
+              46
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/sahne/kurabiye-03.webp",
+          "width": 71,
+          "height": 72,
+          "box": [
+            1350,
+            720,
+            78
+          ],
+          "z": 1,
+          "motion": {
+            "from": [
+              0,
+              -520,
+              -110,
+              1,
+              1
+            ],
+            "to": [
+              0,
+              0,
+              30,
+              1,
+              1
+            ],
+            "start": -0.71,
+            "end": 0.09,
+            "out": {
+              "to": [
+                0,
+                220,
+                90,
+                1,
+                0
+              ],
+              "start": 0.74,
+              "end": 1.02
+            }
+          },
+          "m": {
+            "hide": true
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/sahne/kurabiye-11.webp",
+          "width": 71,
+          "height": 72,
+          "box": [
+            720,
+            770,
+            60
+          ],
+          "z": 1,
+          "motion": {
+            "from": [
+              0,
+              -520,
+              -165,
+              1,
+              1
+            ],
+            "to": [
+              0,
+              0,
+              -25,
+              1,
+              1
+            ],
+            "start": -0.65,
+            "end": 0.15000000000000002,
+            "out": {
+              "to": [
+                0,
+                220,
+                35,
+                1,
+                0
+              ],
+              "start": 0.7999999999999999,
+              "end": 1.08
+            }
+          },
+          "m": {
+            "box": [
+              190,
+              630,
+              40
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/sahne/kurabiye-07.webp",
+          "width": 71,
+          "height": 72,
+          "box": [
+            210,
+            690,
+            68
+          ],
+          "z": 1,
+          "motion": {
+            "from": [
+              0,
+              -520,
+              -135,
+              1,
+              1
+            ],
+            "to": [
+              0,
+              0,
+              5,
+              1,
+              1
+            ],
+            "start": -0.69,
+            "end": 0.11,
+            "out": {
+              "to": [
+                0,
+                220,
+                65,
+                1,
+                0
+              ],
+              "start": 0.76,
+              "end": 1.04
+            }
+          },
+          "m": {
+            "hide": true
+          }
+        },
+        {
+          "kind": "para",
+          "box": [
+            150,
+            262,
+            1300
+          ],
+          "size": 46,
+          "at": [
+            -0.15,
+            0.72
+          ],
+          "text": {
+            "tr": "Kurallar bir cümleye sığıyor: kurabiyeler yukarıdan dökülüyor, sen sınırlı mürekkeple yol çiziyorsun, kumbaraya ne kadar çok kurabiye girerse o kadar çok yıldız kazanıyorsun. Zorluk, borular ve eğik çubuklarla kurulan bölümlerde saklı.",
+            "en": "The rules fit in one sentence: cookies pour from the top, you draw paths with limited ink, and the more cookies reach the bank, the more stars you earn. The challenge hides in levels built from pipes and tilted bars."
+          },
+          "m": {
+            "box": [
+              24,
+              168,
+              352
+            ],
+            "size": 26
+          }
+        }
+      ]
+    },
+    {
+      "length": 230,
+      "mlength": 210,
+      "bg": "#2B1108",
+      "layers": [
+        {
+          "kind": "glow",
+          "box": [
+            760,
+            20,
+            820
+          ],
+          "color": "#E06E3036",
+          "m": {
+            "box": [
+              -160,
+              150,
+              720
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "face": "Fredoka",
+          "box": [
+            130,
+            250,
+            520
+          ],
+          "at": [
+            -0.3
+          ],
+          "kicker": {
+            "tr": "Oyna",
+            "en": "Play"
+          },
+          "accent": "#E06E30",
+          "title": {
+            "tr": "Dördüncü\nbölüm sende.",
+            "en": "Level four\nis yours."
+          },
+          "size": 80,
+          "text": {
+            "tr": "Kumbaraya giden yolu çiz, sonra üstteki oka ya da aşağıdaki düğmeye bas. 120 kurabiyeden kaçı kumbaraya girerse yıldız çubuğu o kadar dolar.",
+            "en": "Draw a path to the piggy bank, then tap the arrow on top or the button below. The star bar fills with every one of the 120 cookies that makes it in."
+          },
+          "m": {
+            "box": [
+              24,
+              12,
+              352
+            ],
+            "size": 32,
+            "text": {
+              "tr": "",
+              "en": ""
+            }
+          }
+        },
+        {
+          "kind": "live",
+          "live": "snack-game",
+          "box": [
+            930,
+            34,
+            430,
+            850
+          ],
+          "z": 5,
+          "motion": {
+            "from": [
+              0,
+              70,
+              0,
+              0.96,
+              0
+            ],
+            "to": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": -0.5,
+            "end": -0.08
+          },
+          "m": {
+            "box": [
+              62,
+              124,
+              276,
+              566
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "length": 240,
+      "mlength": 230,
+      "bg": "#2B1108",
+      "layers": [
+        {
+          "kind": "text",
+          "face": "Fredoka",
+          "box": [
+            100,
+            196,
+            470
+          ],
+          "at": [
+            -0.25
+          ],
+          "kicker": {
+            "tr": "Arayüz",
+            "en": "Interface"
+          },
+          "accent": "#E06E30",
+          "title": {
+            "tr": "Her düğme\nbir bisküvi.",
+            "en": "Every button\nis a biscuit."
+          },
+          "size": 80,
+          "text": {
+            "tr": "UI kiti oyunun kendi malzemesinden yapıldı: kenarı tırtıklı bisküvi düğmeler, çikolata parçalı yıldızlar, bitter çikolata kurdele. Renkler hamurdan bitter çikolataya dokuz tonda ilerliyor.",
+            "en": "The UI kit is made of the game’s own ingredients: scalloped biscuit buttons, chocolate-chip stars, a dark chocolate ribbon. The palette runs in nine shades from raw dough to dark chocolate."
+          },
+          "m": {
+            "box": [
+              24,
+              18,
+              352
+            ],
+            "size": 36,
+            "textSize": 15
+          }
+        },
+        {
+          "kind": "svg",
+          "box": [
+            100,
+            716,
+            480,
+            48
+          ],
+          "at": [
+            0.05
+          ],
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 48\"><rect x=\"0\" y=\"0\" width=\"48\" height=\"48\" rx=\"12\" fill=\"#EDCF9F\"/><rect x=\"54\" y=\"0\" width=\"48\" height=\"48\" rx=\"12\" fill=\"#E9C58A\"/><rect x=\"108\" y=\"0\" width=\"48\" height=\"48\" rx=\"12\" fill=\"#D8A15B\"/><rect x=\"162\" y=\"0\" width=\"48\" height=\"48\" rx=\"12\" fill=\"#E06E30\"/><rect x=\"216\" y=\"0\" width=\"48\" height=\"48\" rx=\"12\" fill=\"#B34214\"/><rect x=\"270\" y=\"0\" width=\"48\" height=\"48\" rx=\"12\" fill=\"#A7370E\"/><rect x=\"324\" y=\"0\" width=\"48\" height=\"48\" rx=\"12\" fill=\"#9D472B\"/><rect x=\"378\" y=\"0\" width=\"48\" height=\"48\" rx=\"12\" fill=\"#7F341C\"/><rect x=\"432\" y=\"0\" width=\"48\" height=\"48\" rx=\"12\" fill=\"#551D0B\"/></svg>",
+          "m": {
+            "box": [
+              24,
+              648,
+              352,
+              35
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/sahne/ui-ads.webp",
+          "width": 85,
+          "height": 85,
+          "box": [
+            660,
+            150,
+            96
+          ],
+          "motion": {
+            "from": [
+              0,
+              50,
+              -10,
+              0.55,
+              0
+            ],
+            "to": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": -0.3,
+            "end": -0.13999999999999999
+          },
+          "m": {
+            "box": [
+              24,
+              300,
+              66
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/sahne/ui-ayar.webp",
+          "width": 86,
+          "height": 85,
+          "box": [
+            776,
+            150,
+            96
+          ],
+          "motion": {
+            "from": [
+              0,
+              50,
+              10,
+              0.55,
+              0
+            ],
+            "to": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": -0.26,
+            "end": -0.1
+          },
+          "m": {
+            "box": [
+              112,
+              300,
+              66
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/sahne/ui-yeniden.webp",
+          "width": 85,
+          "height": 85,
+          "box": [
+            892,
+            150,
+            96
+          ],
+          "motion": {
+            "from": [
+              0,
+              50,
+              -10,
+              0.55,
+              0
+            ],
+            "to": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": -0.22,
+            "end": -0.06
+          },
+          "m": {
+            "box": [
+              200,
+              300,
+              66
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/sahne/ui-kapat.webp",
+          "width": 85,
+          "height": 85,
+          "box": [
+            1008,
+            150,
+            96
+          ],
+          "motion": {
+            "from": [
+              0,
+              50,
+              10,
+              0.55,
+              0
+            ],
+            "to": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": -0.18,
+            "end": -0.01999999999999999
+          },
+          "m": {
+            "box": [
+              288,
+              300,
+              66
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/sahne/ui-miknatis.webp",
+          "width": 76,
+          "height": 79,
+          "box": [
+            664,
+            280,
+            88
+          ],
+          "motion": {
+            "from": [
+              0,
+              50,
+              -10,
+              0.55,
+              0
+            ],
+            "to": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": -0.14,
+            "end": 0.01999999999999999
+          },
+          "m": {
+            "box": [
+              26,
+              388,
+              62
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/sahne/ui-kurabiye.webp",
+          "width": 76,
+          "height": 78,
+          "box": [
+            780,
+            280,
+            88
+          ],
+          "motion": {
+            "from": [
+              0,
+              50,
+              10,
+              0.55,
+              0
+            ],
+            "to": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": -0.1,
+            "end": 0.06
+          },
+          "m": {
+            "box": [
+              114,
+              388,
+              62
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/sahne/ui-cizgi.webp",
+          "width": 76,
+          "height": 78,
+          "box": [
+            896,
+            280,
+            88
+          ],
+          "motion": {
+            "from": [
+              0,
+              50,
+              -10,
+              0.55,
+              0
+            ],
+            "to": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": -0.06,
+            "end": 0.1
+          },
+          "m": {
+            "box": [
+              202,
+              388,
+              62
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/sahne/ui-kes.webp",
+          "width": 76,
+          "height": 79,
+          "box": [
+            1012,
+            280,
+            88
+          ],
+          "motion": {
+            "from": [
+              0,
+              50,
+              10,
+              0.55,
+              0
+            ],
+            "to": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": -0.02,
+            "end": 0.14
+          },
+          "m": {
+            "box": [
+              290,
+              388,
+              62
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/sahne/ui-cubuk.webp",
+          "width": 139,
+          "height": 55,
+          "box": [
+            660,
+            412,
+            170
+          ],
+          "motion": {
+            "from": [
+              0,
+              50,
+              -4,
+              0.55,
+              0
+            ],
+            "to": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": 0.02,
+            "end": 0.18
+          },
+          "m": {
+            "box": [
+              268,
+              584,
+              100
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/sahne/ui-yildiz-kucuk.webp",
+          "width": 41,
+          "height": 40,
+          "box": [
+            856,
+            422,
+            46
+          ],
+          "motion": {
+            "from": [
+              0,
+              50,
+              -10,
+              0.55,
+              0
+            ],
+            "to": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": 0.05,
+            "end": 0.21000000000000002
+          },
+          "m": {
+            "hide": true
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/sahne/ui-murekkep.webp",
+          "width": 32,
+          "height": 32,
+          "box": [
+            928,
+            427,
+            38
+          ],
+          "motion": {
+            "from": [
+              0,
+              50,
+              -10,
+              0.55,
+              0
+            ],
+            "to": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": 0.07,
+            "end": 0.23
+          },
+          "m": {
+            "hide": true
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/sahne/ui-ok.webp",
+          "width": 27,
+          "height": 33,
+          "box": [
+            992,
+            424,
+            32
+          ],
+          "motion": {
+            "from": [
+              0,
+              50,
+              -10,
+              0.55,
+              0
+            ],
+            "to": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": 0.09,
+            "end": 0.25
+          },
+          "m": {
+            "hide": true
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/sahne/ui-muzik.webp",
+          "width": 37,
+          "height": 37,
+          "box": [
+            1050,
+            425,
+            40
+          ],
+          "motion": {
+            "from": [
+              0,
+              50,
+              -10,
+              0.55,
+              0
+            ],
+            "to": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": 0.11,
+            "end": 0.27
+          },
+          "m": {
+            "hide": true
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/sahne/yildiz-krem.webp",
+          "width": 101,
+          "height": 97,
+          "box": [
+            660,
+            522,
+            110
+          ],
+          "motion": {
+            "from": [
+              0,
+              50,
+              -20,
+              0.55,
+              0
+            ],
+            "to": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": 0.1,
+            "end": 0.26
+          },
+          "m": {
+            "box": [
+              24,
+              476,
+              72
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/sahne/yildiz-krem-kirik.webp",
+          "width": 100,
+          "height": 97,
+          "box": [
+            785,
+            522,
+            110
+          ],
+          "motion": {
+            "from": [
+              0,
+              50,
+              20,
+              0.55,
+              0
+            ],
+            "to": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": 0.13,
+            "end": 0.29000000000000004
+          },
+          "m": {
+            "box": [
+              112,
+              476,
+              72
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/sahne/yildiz-kirmizi.webp",
+          "width": 101,
+          "height": 96,
+          "box": [
+            910,
+            522,
+            110
+          ],
+          "motion": {
+            "from": [
+              0,
+              50,
+              -20,
+              0.55,
+              0
+            ],
+            "to": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": 0.16,
+            "end": 0.32
+          },
+          "m": {
+            "box": [
+              200,
+              476,
+              72
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/sahne/yildiz-kirmizi-kirik.webp",
+          "width": 100,
+          "height": 96,
+          "box": [
+            1035,
+            522,
+            110
+          ],
+          "motion": {
+            "from": [
+              0,
+              50,
+              20,
+              0.55,
+              0
+            ],
+            "to": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": 0.19,
+            "end": 0.35
+          },
+          "m": {
+            "box": [
+              288,
+              476,
+              72
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/sahne/ui-panel.webp",
+          "width": 308,
+          "height": 464,
+          "box": [
+            1212,
+            150,
+            310
+          ],
+          "motion": {
+            "from": [
+              0,
+              80,
+              6,
+              0.8,
+              0
+            ],
+            "to": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": -0.2,
+            "end": 0.02
+          },
+          "m": {
+            "hide": true
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/sahne/ui-kurdele.webp",
+          "width": 249,
+          "height": 67,
+          "box": [
+            1194,
+            272,
+            347
+          ],
+          "motion": {
+            "from": [
+              0,
+              50,
+              -6,
+              0.55,
+              0
+            ],
+            "to": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": 0.2,
+            "end": 0.36
+          },
+          "m": {
+            "box": [
+              24,
+              580,
+              226
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "length": 220,
+      "mlength": 210,
+      "bg": "#E06E30",
+      "layers": [
+        {
+          "kind": "glow",
+          "box": [
+            600,
+            40,
+            1000
+          ],
+          "color": "#EDCF9F80",
+          "m": {
+            "box": [
+              -120,
+              260,
+              640
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "face": "Fredoka",
+          "box": [
+            100,
+            160,
+            540
+          ],
+          "at": [
+            -0.25
+          ],
+          "kicker": {
+            "tr": "Karakterler",
+            "en": "Characters"
+          },
+          "accent": "#551D0B",
+          "color": "#2B1108",
+          "ink": "rgba(43,17,8,.84)",
+          "title": {
+            "tr": "Kurabiyeleri\nbekleyenler.",
+            "en": "Waiting for\nthe cookies."
+          },
+          "size": 84,
+          "text": {
+            "tr": "Her bölümün sonunda kurabiyeleri bir karakter karşılıyor: tavşan, panda, kumbara domuz ve tilki. Dördü de aynı yumuşak, yuvarlak kalıptan çıkıyor.",
+            "en": "At the end of every level, a character catches the cookies: a bunny, a panda, a piggy bank and a fox. All four come from the same soft, round mould."
+          },
+          "m": {
+            "box": [
+              24,
+              20,
+              352
+            ],
+            "size": 38,
+            "textSize": 15
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/karakter/01.webp",
+          "width": 587,
+          "height": 640,
+          "box": [
+            600,
+            505,
+            230
+          ],
+          "z": 3,
+          "origin": [
+            50,
+            100
+          ],
+          "motion": {
+            "from": [
+              0,
+              240,
+              -14,
+              0.7,
+              0
+            ],
+            "to": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": -0.32,
+            "end": -0.06
+          },
+          "m": {
+            "box": [
+              26,
+              300,
+              160
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "face": "Fredoka",
+          "box": [
+            600,
+            790,
+            230
+          ],
+          "align": "center",
+          "at": [
+            -0.1
+          ],
+          "kicker": {
+            "tr": "Tavşan",
+            "en": "Bunny"
+          },
+          "accent": "#551D0B",
+          "m": {
+            "hide": true
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/karakter/02.webp",
+          "width": 662,
+          "height": 640,
+          "box": [
+            832,
+            514,
+            250
+          ],
+          "z": 3,
+          "origin": [
+            50,
+            100
+          ],
+          "motion": {
+            "from": [
+              0,
+              240,
+              14,
+              0.7,
+              0
+            ],
+            "to": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": -0.22,
+            "end": 0.04000000000000001
+          },
+          "m": {
+            "box": [
+              206,
+              306,
+              168
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "face": "Fredoka",
+          "box": [
+            832,
+            790,
+            250
+          ],
+          "align": "center",
+          "at": [
+            0
+          ],
+          "kicker": {
+            "tr": "Panda",
+            "en": "Panda"
+          },
+          "accent": "#551D0B",
+          "m": {
+            "hide": true
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/karakter/03.webp",
+          "width": 686,
+          "height": 640,
+          "box": [
+            1078,
+            512,
+            256
+          ],
+          "z": 3,
+          "origin": [
+            50,
+            100
+          ],
+          "motion": {
+            "from": [
+              0,
+              240,
+              -14,
+              0.7,
+              0
+            ],
+            "to": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": -0.12,
+            "end": 0.14
+          },
+          "m": {
+            "box": [
+              22,
+              494,
+              174
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "face": "Fredoka",
+          "box": [
+            1078,
+            790,
+            256
+          ],
+          "align": "center",
+          "at": [
+            0.1
+          ],
+          "kicker": {
+            "tr": "Kumbara",
+            "en": "Piggy bank"
+          },
+          "accent": "#551D0B",
+          "m": {
+            "hide": true
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/karakter/04.webp",
+          "width": 685,
+          "height": 640,
+          "box": [
+            1322,
+            512,
+            256
+          ],
+          "z": 3,
+          "origin": [
+            50,
+            100
+          ],
+          "motion": {
+            "from": [
+              0,
+              240,
+              14,
+              0.7,
+              0
+            ],
+            "to": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": -0.019999999999999962,
+            "end": 0.24000000000000005
+          },
+          "m": {
+            "box": [
+              202,
+              494,
+              174
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "face": "Fredoka",
+          "box": [
+            1322,
+            790,
+            256
+          ],
+          "align": "center",
+          "at": [
+            0.20000000000000004
+          ],
+          "kicker": {
+            "tr": "Tilki",
+            "en": "Fox"
+          },
+          "accent": "#551D0B",
+          "m": {
+            "hide": true
+          }
+        }
+      ]
+    },
+    {
+      "length": 260,
+      "mlength": 240,
+      "bg": "#7A1B1B",
+      "bgShift": {
+        "color": "#7A5E0E",
+        "start": 0.35,
+        "end": 0.65
+      },
+      "layers": [
+        {
+          "kind": "text",
+          "face": "Fredoka",
+          "box": [
+            100,
+            62,
+            700
+          ],
+          "at": [
+            -0.3
+          ],
+          "kicker": {
+            "tr": "Bölüm tasarımı",
+            "en": "Level design"
+          },
+          "accent": "#EDCF9F",
+          "title": {
+            "tr": "Yirmi bölüm,\niki sahne.",
+            "en": "Twenty levels,\ntwo stages."
+          },
+          "size": 70,
+          "m": {
+            "box": [
+              24,
+              18,
+              352
+            ],
+            "size": 34
+          }
+        },
+        {
+          "kind": "text",
+          "face": "Fredoka",
+          "box": [
+            900,
+            112,
+            560
+          ],
+          "at": [
+            -0.2
+          ],
+          "textSize": 21,
+          "ink": "rgba(241,233,222,.88)",
+          "text": {
+            "tr": "21–40. bölümler, balonlu kırmızı sahnede ve sarı sahnede boru parçalarıyla kuruldu. Kurabiyelerin döküldüğü ok, kumbaranın yeri ve kurabiye sayısı her bölümde değişiyor.",
+            "en": "Levels 21–40, built from pipe pieces on the red balloon stage and the yellow stage. The pouring arrow, the bank’s position and the number of cookies change in every level."
+          },
+          "m": {
+            "hide": true
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/bolum/01.webp",
+          "width": 652,
+          "height": 1160,
+          "box": [
+            100,
+            304,
+            157
+          ],
+          "radius": 18,
+          "motion": {
+            "from": [
+              300,
+              0,
+              0,
+              1,
+              1
+            ],
+            "to": [
+              -560,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": -0.55,
+            "end": 1.15
+          },
+          "m": {
+            "radius": 15,
+            "box": [
+              24,
+              192,
+              132
+            ],
+            "motion": {
+              "from": [
+                120,
+                0,
+                0,
+                1,
+                1
+              ],
+              "to": [
+                -1000,
+                0,
+                0,
+                1,
+                1
+              ],
+              "start": -0.5,
+              "end": 1.15
+            }
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/bolum/02.webp",
+          "width": 652,
+          "height": 1160,
+          "box": [
+            285,
+            304,
+            157
+          ],
+          "radius": 18,
+          "motion": {
+            "from": [
+              300,
+              0,
+              0,
+              1,
+              1
+            ],
+            "to": [
+              -560,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": -0.55,
+            "end": 1.15
+          },
+          "m": {
+            "radius": 15,
+            "box": [
+              174,
+              192,
+              132
+            ],
+            "motion": {
+              "from": [
+                120,
+                0,
+                0,
+                1,
+                1
+              ],
+              "to": [
+                -1000,
+                0,
+                0,
+                1,
+                1
+              ],
+              "start": -0.5,
+              "end": 1.15
+            }
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/bolum/03.webp",
+          "width": 652,
+          "height": 1160,
+          "box": [
+            470,
+            304,
+            157
+          ],
+          "radius": 18,
+          "motion": {
+            "from": [
+              300,
+              0,
+              0,
+              1,
+              1
+            ],
+            "to": [
+              -560,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": -0.55,
+            "end": 1.15
+          },
+          "m": {
+            "radius": 15,
+            "box": [
+              324,
+              192,
+              132
+            ],
+            "motion": {
+              "from": [
+                120,
+                0,
+                0,
+                1,
+                1
+              ],
+              "to": [
+                -1000,
+                0,
+                0,
+                1,
+                1
+              ],
+              "start": -0.5,
+              "end": 1.15
+            }
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/bolum/04.webp",
+          "width": 652,
+          "height": 1160,
+          "box": [
+            655,
+            304,
+            157
+          ],
+          "radius": 18,
+          "motion": {
+            "from": [
+              300,
+              0,
+              0,
+              1,
+              1
+            ],
+            "to": [
+              -560,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": -0.55,
+            "end": 1.15
+          },
+          "m": {
+            "radius": 15,
+            "box": [
+              474,
+              192,
+              132
+            ],
+            "motion": {
+              "from": [
+                120,
+                0,
+                0,
+                1,
+                1
+              ],
+              "to": [
+                -1000,
+                0,
+                0,
+                1,
+                1
+              ],
+              "start": -0.5,
+              "end": 1.15
+            }
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/bolum/05.webp",
+          "width": 652,
+          "height": 1160,
+          "box": [
+            840,
+            304,
+            157
+          ],
+          "radius": 18,
+          "motion": {
+            "from": [
+              300,
+              0,
+              0,
+              1,
+              1
+            ],
+            "to": [
+              -560,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": -0.55,
+            "end": 1.15
+          },
+          "m": {
+            "radius": 15,
+            "box": [
+              624,
+              192,
+              132
+            ],
+            "motion": {
+              "from": [
+                120,
+                0,
+                0,
+                1,
+                1
+              ],
+              "to": [
+                -1000,
+                0,
+                0,
+                1,
+                1
+              ],
+              "start": -0.5,
+              "end": 1.15
+            }
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/bolum/06.webp",
+          "width": 652,
+          "height": 1160,
+          "box": [
+            1025,
+            304,
+            157
+          ],
+          "radius": 18,
+          "motion": {
+            "from": [
+              300,
+              0,
+              0,
+              1,
+              1
+            ],
+            "to": [
+              -560,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": -0.55,
+            "end": 1.15
+          },
+          "m": {
+            "radius": 15,
+            "box": [
+              774,
+              192,
+              132
+            ],
+            "motion": {
+              "from": [
+                120,
+                0,
+                0,
+                1,
+                1
+              ],
+              "to": [
+                -1000,
+                0,
+                0,
+                1,
+                1
+              ],
+              "start": -0.5,
+              "end": 1.15
+            }
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/bolum/07.webp",
+          "width": 652,
+          "height": 1160,
+          "box": [
+            1210,
+            304,
+            157
+          ],
+          "radius": 18,
+          "motion": {
+            "from": [
+              300,
+              0,
+              0,
+              1,
+              1
+            ],
+            "to": [
+              -560,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": -0.55,
+            "end": 1.15
+          },
+          "m": {
+            "radius": 15,
+            "box": [
+              924,
+              192,
+              132
+            ],
+            "motion": {
+              "from": [
+                120,
+                0,
+                0,
+                1,
+                1
+              ],
+              "to": [
+                -1000,
+                0,
+                0,
+                1,
+                1
+              ],
+              "start": -0.5,
+              "end": 1.15
+            }
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/bolum/08.webp",
+          "width": 652,
+          "height": 1160,
+          "box": [
+            1395,
+            304,
+            157
+          ],
+          "radius": 18,
+          "motion": {
+            "from": [
+              300,
+              0,
+              0,
+              1,
+              1
+            ],
+            "to": [
+              -560,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": -0.55,
+            "end": 1.15
+          },
+          "m": {
+            "radius": 15,
+            "box": [
+              1074,
+              192,
+              132
+            ],
+            "motion": {
+              "from": [
+                120,
+                0,
+                0,
+                1,
+                1
+              ],
+              "to": [
+                -1000,
+                0,
+                0,
+                1,
+                1
+              ],
+              "start": -0.5,
+              "end": 1.15
+            }
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/bolum/09.webp",
+          "width": 652,
+          "height": 1160,
+          "box": [
+            1580,
+            304,
+            157
+          ],
+          "radius": 18,
+          "motion": {
+            "from": [
+              300,
+              0,
+              0,
+              1,
+              1
+            ],
+            "to": [
+              -560,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": -0.55,
+            "end": 1.15
+          },
+          "m": {
+            "radius": 15,
+            "box": [
+              1224,
+              192,
+              132
+            ],
+            "motion": {
+              "from": [
+                120,
+                0,
+                0,
+                1,
+                1
+              ],
+              "to": [
+                -1000,
+                0,
+                0,
+                1,
+                1
+              ],
+              "start": -0.5,
+              "end": 1.15
+            }
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/bolum/10.webp",
+          "width": 652,
+          "height": 1160,
+          "box": [
+            1765,
+            304,
+            157
+          ],
+          "radius": 18,
+          "motion": {
+            "from": [
+              300,
+              0,
+              0,
+              1,
+              1
+            ],
+            "to": [
+              -560,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": -0.55,
+            "end": 1.15
+          },
+          "m": {
+            "radius": 15,
+            "box": [
+              1374,
+              192,
+              132
+            ],
+            "motion": {
+              "from": [
+                120,
+                0,
+                0,
+                1,
+                1
+              ],
+              "to": [
+                -1000,
+                0,
+                0,
+                1,
+                1
+              ],
+              "start": -0.5,
+              "end": 1.15
+            }
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/bolum/11.webp",
+          "width": 652,
+          "height": 1160,
+          "box": [
+            -300,
+            600,
+            157
+          ],
+          "radius": 18,
+          "motion": {
+            "from": [
+              -560,
+              0,
+              0,
+              1,
+              1
+            ],
+            "to": [
+              320,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": -0.55,
+            "end": 1.15
+          },
+          "m": {
+            "radius": 15,
+            "box": [
+              -1000,
+              448,
+              132
+            ],
+            "motion": {
+              "from": [
+                -120,
+                0,
+                0,
+                1,
+                1
+              ],
+              "to": [
+                1000,
+                0,
+                0,
+                1,
+                1
+              ],
+              "start": -0.5,
+              "end": 1.15
+            }
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/bolum/12.webp",
+          "width": 652,
+          "height": 1160,
+          "box": [
+            -115,
+            600,
+            157
+          ],
+          "radius": 18,
+          "motion": {
+            "from": [
+              -560,
+              0,
+              0,
+              1,
+              1
+            ],
+            "to": [
+              320,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": -0.55,
+            "end": 1.15
+          },
+          "m": {
+            "radius": 15,
+            "box": [
+              -850,
+              448,
+              132
+            ],
+            "motion": {
+              "from": [
+                -120,
+                0,
+                0,
+                1,
+                1
+              ],
+              "to": [
+                1000,
+                0,
+                0,
+                1,
+                1
+              ],
+              "start": -0.5,
+              "end": 1.15
+            }
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/bolum/13.webp",
+          "width": 652,
+          "height": 1160,
+          "box": [
+            70,
+            600,
+            157
+          ],
+          "radius": 18,
+          "motion": {
+            "from": [
+              -560,
+              0,
+              0,
+              1,
+              1
+            ],
+            "to": [
+              320,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": -0.55,
+            "end": 1.15
+          },
+          "m": {
+            "radius": 15,
+            "box": [
+              -700,
+              448,
+              132
+            ],
+            "motion": {
+              "from": [
+                -120,
+                0,
+                0,
+                1,
+                1
+              ],
+              "to": [
+                1000,
+                0,
+                0,
+                1,
+                1
+              ],
+              "start": -0.5,
+              "end": 1.15
+            }
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/bolum/14.webp",
+          "width": 652,
+          "height": 1160,
+          "box": [
+            255,
+            600,
+            157
+          ],
+          "radius": 18,
+          "motion": {
+            "from": [
+              -560,
+              0,
+              0,
+              1,
+              1
+            ],
+            "to": [
+              320,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": -0.55,
+            "end": 1.15
+          },
+          "m": {
+            "radius": 15,
+            "box": [
+              -550,
+              448,
+              132
+            ],
+            "motion": {
+              "from": [
+                -120,
+                0,
+                0,
+                1,
+                1
+              ],
+              "to": [
+                1000,
+                0,
+                0,
+                1,
+                1
+              ],
+              "start": -0.5,
+              "end": 1.15
+            }
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/bolum/15.webp",
+          "width": 652,
+          "height": 1160,
+          "box": [
+            440,
+            600,
+            157
+          ],
+          "radius": 18,
+          "motion": {
+            "from": [
+              -560,
+              0,
+              0,
+              1,
+              1
+            ],
+            "to": [
+              320,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": -0.55,
+            "end": 1.15
+          },
+          "m": {
+            "radius": 15,
+            "box": [
+              -400,
+              448,
+              132
+            ],
+            "motion": {
+              "from": [
+                -120,
+                0,
+                0,
+                1,
+                1
+              ],
+              "to": [
+                1000,
+                0,
+                0,
+                1,
+                1
+              ],
+              "start": -0.5,
+              "end": 1.15
+            }
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/bolum/16.webp",
+          "width": 652,
+          "height": 1160,
+          "box": [
+            625,
+            600,
+            157
+          ],
+          "radius": 18,
+          "motion": {
+            "from": [
+              -560,
+              0,
+              0,
+              1,
+              1
+            ],
+            "to": [
+              320,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": -0.55,
+            "end": 1.15
+          },
+          "m": {
+            "radius": 15,
+            "box": [
+              -250,
+              448,
+              132
+            ],
+            "motion": {
+              "from": [
+                -120,
+                0,
+                0,
+                1,
+                1
+              ],
+              "to": [
+                1000,
+                0,
+                0,
+                1,
+                1
+              ],
+              "start": -0.5,
+              "end": 1.15
+            }
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/bolum/17.webp",
+          "width": 652,
+          "height": 1160,
+          "box": [
+            810,
+            600,
+            157
+          ],
+          "radius": 18,
+          "motion": {
+            "from": [
+              -560,
+              0,
+              0,
+              1,
+              1
+            ],
+            "to": [
+              320,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": -0.55,
+            "end": 1.15
+          },
+          "m": {
+            "radius": 15,
+            "box": [
+              -100,
+              448,
+              132
+            ],
+            "motion": {
+              "from": [
+                -120,
+                0,
+                0,
+                1,
+                1
+              ],
+              "to": [
+                1000,
+                0,
+                0,
+                1,
+                1
+              ],
+              "start": -0.5,
+              "end": 1.15
+            }
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/bolum/18.webp",
+          "width": 652,
+          "height": 1160,
+          "box": [
+            995,
+            600,
+            157
+          ],
+          "radius": 18,
+          "motion": {
+            "from": [
+              -560,
+              0,
+              0,
+              1,
+              1
+            ],
+            "to": [
+              320,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": -0.55,
+            "end": 1.15
+          },
+          "m": {
+            "radius": 15,
+            "box": [
+              50,
+              448,
+              132
+            ],
+            "motion": {
+              "from": [
+                -120,
+                0,
+                0,
+                1,
+                1
+              ],
+              "to": [
+                1000,
+                0,
+                0,
+                1,
+                1
+              ],
+              "start": -0.5,
+              "end": 1.15
+            }
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/bolum/19.webp",
+          "width": 652,
+          "height": 1160,
+          "box": [
+            1180,
+            600,
+            157
+          ],
+          "radius": 18,
+          "motion": {
+            "from": [
+              -560,
+              0,
+              0,
+              1,
+              1
+            ],
+            "to": [
+              320,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": -0.55,
+            "end": 1.15
+          },
+          "m": {
+            "radius": 15,
+            "box": [
+              200,
+              448,
+              132
+            ],
+            "motion": {
+              "from": [
+                -120,
+                0,
+                0,
+                1,
+                1
+              ],
+              "to": [
+                1000,
+                0,
+                0,
+                1,
+                1
+              ],
+              "start": -0.5,
+              "end": 1.15
+            }
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/bolum/20.webp",
+          "width": 652,
+          "height": 1160,
+          "box": [
+            1365,
+            600,
+            157
+          ],
+          "radius": 18,
+          "motion": {
+            "from": [
+              -560,
+              0,
+              0,
+              1,
+              1
+            ],
+            "to": [
+              320,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": -0.55,
+            "end": 1.15
+          },
+          "m": {
+            "radius": 15,
+            "box": [
+              350,
+              448,
+              132
+            ],
+            "motion": {
+              "from": [
+                -120,
+                0,
+                0,
+                1,
+                1
+              ],
+              "to": [
+                1000,
+                0,
+                0,
+                1,
+                1
+              ],
+              "start": -0.5,
+              "end": 1.15
+            }
+          }
+        }
+      ]
+    },
+    {
+      "length": 220,
+      "mlength": 210,
+      "bg": "#2B1108",
+      "layers": [
+        {
+          "kind": "glow",
+          "box": [
+            700,
+            -160,
+            900
+          ],
+          "color": "#E06E302A",
+          "m": {
+            "box": [
+              -140,
+              200,
+              680
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "face": "Fredoka",
+          "box": [
+            100,
+            150,
+            430
+          ],
+          "at": [
+            -0.25
+          ],
+          "kicker": {
+            "tr": "Mağaza görselleri",
+            "en": "Store visuals"
+          },
+          "accent": "#E06E30",
+          "title": {
+            "tr": "Çiz, doyur,\ntopla.",
+            "en": "Draw, feed,\ncollect."
+          },
+          "size": 80,
+          "text": {
+            "tr": "Google Play sayfası için hazırlanan tanıtım görselleri. Her biri oyunun bir fiilini tek ekranda anlatıyor: yolunu çiz, kumbarayı doyur, ödülleri topla.",
+            "en": "Promotional visuals for the Google Play page. Each one tells a single verb of the game on one screen: draw your way, feed the bank, collect awards."
+          },
+          "m": {
+            "box": [
+              24,
+              18,
+              352
+            ],
+            "size": 36,
+            "textSize": 15
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/sahne/magaza-genis.webp",
+          "width": 959,
+          "height": 472,
+          "box": [
+            590,
+            64,
+            920
+          ],
+          "z": 2,
+          "motion": {
+            "from": [
+              70,
+              0,
+              0,
+              1,
+              0
+            ],
+            "to": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": -0.45,
+            "end": 0.02
+          },
+          "m": {
+            "box": [
+              24,
+              272,
+              352
+            ],
+            "motion": {
+              "from": [
+                0,
+                50,
+                0,
+                1,
+                0
+              ],
+              "to": [
+                0,
+                0,
+                0,
+                1,
+                1
+              ],
+              "start": -0.4,
+              "end": 0.02
+            }
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/sahne/magaza-1.webp",
+          "width": 213,
+          "height": 457,
+          "box": [
+            680,
+            560,
+            140
+          ],
+          "z": 3,
+          "motion": {
+            "from": [
+              0,
+              170,
+              -4,
+              1,
+              0
+            ],
+            "to": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": 0.02,
+            "end": 0.24
+          },
+          "m": {
+            "hide": true
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/sahne/magaza-3.webp",
+          "width": 260,
+          "height": 457,
+          "box": [
+            860,
+            560,
+            171
+          ],
+          "z": 3,
+          "motion": {
+            "from": [
+              0,
+              170,
+              4,
+              1,
+              0
+            ],
+            "to": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": 0.08,
+            "end": 0.3
+          },
+          "m": {
+            "box": [
+              58,
+              480,
+              122
+            ],
+            "motion": {
+              "from": [
+                0,
+                120,
+                -4,
+                1,
+                0
+              ],
+              "to": [
+                0,
+                0,
+                0,
+                1,
+                1
+              ],
+              "start": 0.02,
+              "end": 0.24
+            }
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/sahne/magaza-2.webp",
+          "width": 214,
+          "height": 457,
+          "box": [
+            1071,
+            560,
+            140
+          ],
+          "z": 3,
+          "motion": {
+            "from": [
+              0,
+              170,
+              -4,
+              1,
+              0
+            ],
+            "to": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": 0.14,
+            "end": 0.36
+          },
+          "m": {
+            "hide": true
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/sahne/magaza-4.webp",
+          "width": 259,
+          "height": 457,
+          "box": [
+            1251,
+            560,
+            170
+          ],
+          "z": 3,
+          "motion": {
+            "from": [
+              0,
+              170,
+              4,
+              1,
+              0
+            ],
+            "to": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": 0.2,
+            "end": 0.42
+          },
+          "m": {
+            "box": [
+              220,
+              480,
+              122
+            ],
+            "motion": {
+              "from": [
+                0,
+                120,
+                4,
+                1,
+                0
+              ],
+              "to": [
+                0,
+                0,
+                0,
+                1,
+                1
+              ],
+              "start": 0.1,
+              "end": 0.32
+            }
+          }
+        }
+      ]
+    },
+    {
+      "length": 210,
+      "mlength": 200,
+      "bg": "#0B1F5C",
+      "layers": [
+        {
+          "kind": "glow",
+          "box": [
+            760,
+            -120,
+            900
+          ],
+          "color": "#3D6BFF3A",
+          "m": {
+            "box": [
+              -160,
+              220,
+              720
+            ]
+          }
+        },
+        {
+          "kind": "text",
+          "face": "Fredoka",
+          "box": [
+            100,
+            170,
+            560
+          ],
+          "at": [
+            -0.25
+          ],
+          "kicker": {
+            "tr": "Ekip işi · 2025",
+            "en": "Team work · 2025"
+          },
+          "accent": "#EDCF9F",
+          "title": {
+            "tr": "Perde\nkapanıyor.",
+            "en": "Curtain\ncall."
+          },
+          "size": 96,
+          "text": {
+            "tr": "Snack Pack, Asteri Game Studio’nun dört kişilik sanat ekibiyle hazırlandı. Arayüz, karakterler ve asset’ler Photoshop’ta çizildi, bölümler Unity’de kuruldu, Google Play videosu After Effects’te kurgulandı.",
+            "en": "Snack Pack was made with Asteri Game Studio’s four-person art team. The UI, characters and assets were drawn in Photoshop, the levels were built in Unity, and the Google Play video was cut in After Effects."
+          },
+          "m": {
+            "box": [
+              24,
+              20,
+              352
+            ],
+            "size": 40,
+            "textSize": 15
+          }
+        },
+        {
+          "kind": "steps",
+          "box": [
+            100,
+            776,
+            560
+          ],
+          "at": [
+            0.12,
+            0.38,
+            0.64
+          ],
+          "labels": [
+            {
+              "tr": "Photoshop",
+              "en": "Photoshop"
+            },
+            {
+              "tr": "Unity",
+              "en": "Unity"
+            },
+            {
+              "tr": "After Effects",
+              "en": "After Effects"
+            }
+          ],
+          "m": {
+            "hide": true
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/bolum/07.webp",
+          "width": 652,
+          "height": 1160,
+          "box": [
+            790,
+            258,
+            250
+          ],
+          "radius": 29,
+          "z": 2,
+          "motion": {
+            "from": [
+              130,
+              90,
+              0,
+              0.9,
+              0
+            ],
+            "to": [
+              0,
+              0,
+              -8,
+              1,
+              1
+            ],
+            "start": -0.35,
+            "end": 0.05
+          },
+          "m": {
+            "radius": 13,
+            "box": [
+              30,
+              420,
+              116
+            ],
+            "motion": {
+              "from": [
+                60,
+                60,
+                0,
+                0.9,
+                0
+              ],
+              "to": [
+                0,
+                0,
+                -8,
+                1,
+                1
+              ],
+              "start": -0.35,
+              "end": 0.05
+            }
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/bolum/14.webp",
+          "width": 652,
+          "height": 1160,
+          "box": [
+            1268,
+            258,
+            250
+          ],
+          "radius": 29,
+          "z": 2,
+          "motion": {
+            "from": [
+              -130,
+              90,
+              0,
+              0.9,
+              0
+            ],
+            "to": [
+              0,
+              0,
+              8,
+              1,
+              1
+            ],
+            "start": -0.3,
+            "end": 0.1
+          },
+          "m": {
+            "radius": 13,
+            "box": [
+              254,
+              420,
+              116
+            ],
+            "motion": {
+              "from": [
+                -60,
+                60,
+                0,
+                0.9,
+                0
+              ],
+              "to": [
+                0,
+                0,
+                8,
+                1,
+                1
+              ],
+              "start": -0.3,
+              "end": 0.1
+            }
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/sahne/acilis-ekrani.webp",
+          "width": 240,
+          "height": 380,
+          "box": [
+            1000,
+            196,
+            308
+          ],
+          "z": 3,
+          "motion": {
+            "from": [
+              0,
+              140,
+              0,
+              0.92,
+              0
+            ],
+            "to": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": -0.38,
+            "end": 0.02
+          },
+          "m": {
+            "box": [
+              120,
+              392,
+              160
+            ]
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/sahne/yildiz-krem.webp",
+          "width": 101,
+          "height": 97,
+          "box": [
+            1008,
+            82,
+            84
+          ],
+          "z": 4,
+          "motion": {
+            "from": [
+              0,
+              40,
+              -40,
+              0.2,
+              0
+            ],
+            "to": [
+              0,
+              0,
+              -12,
+              1,
+              1
+            ],
+            "start": 0.4,
+            "end": 0.5
+          },
+          "m": {
+            "hide": true
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/sahne/yildiz-krem.webp",
+          "width": 101,
+          "height": 97,
+          "box": [
+            1102,
+            50,
+            104
+          ],
+          "z": 4,
+          "motion": {
+            "from": [
+              0,
+              40,
+              -40,
+              0.2,
+              0
+            ],
+            "to": [
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "start": 0.5,
+            "end": 0.6
+          },
+          "m": {
+            "hide": true
+          }
+        },
+        {
+          "kind": "photo",
+          "src": "/images/snack-pack/sahne/yildiz-krem.webp",
+          "width": 101,
+          "height": 97,
+          "box": [
+            1216,
+            82,
+            84
+          ],
+          "z": 4,
+          "motion": {
+            "from": [
+              0,
+              40,
+              40,
+              0.2,
+              0
+            ],
+            "to": [
+              0,
+              0,
+              12,
+              1,
+              1
+            ],
+            "start": 0.6,
+            "end": 0.7
+          },
+          "m": {
+            "hide": true
+          }
+        }
+      ]
+    }
   ]
 }

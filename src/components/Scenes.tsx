@@ -4,8 +4,10 @@ import { useLang } from '../lib/i18n';
 import { reducedMotion, refreshSoon } from '../lib/scroll';
 import { SceneProgress } from './sceneProgress';
 
-// Projeye özel canlı katmanlar (kind: 'live'); yalnızca o katmanı kullanan sayfada yüklenir
+// Projeye özel canlı katmanlar (kind: 'live'); yalnızca o katmanı kullanan sayfada yüklenir.
+// Adı 'snack-' ile başlayanlar Snack Pack'in (oynanabilir bölüm), diğerleri Kusur'un
 const KusurLive = lazy(() => import('./kusur/KusurLive'));
+const SnackLive = lazy(() => import('./snack/SnackLive'));
 
 // Sahne motoru: proje sayfasını ekranda sabit kalan sahnelere böler (bkz. Project.scenes).
 // Sahne boyunca kaydırma 0-1 arası bir ilerlemeye çevrilir; her katman bu ilerlemeye göre from → to arasında
@@ -613,7 +615,7 @@ function LayerBody({ L, geo, w }: { L: SceneLayer; geo: Geo; w: number }) {
     case 'live':
       return (
         <Suspense fallback={null}>
-          <KusurLive name={L.live ?? ''} w={w} props={L.props} />
+          {L.live?.startsWith('snack-') ? <SnackLive name={L.live} w={w} /> : <KusurLive name={L.live ?? ''} w={w} props={L.props} />}
         </Suspense>
       );
     default:

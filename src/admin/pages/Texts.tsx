@@ -57,6 +57,7 @@ const GROUPS: { title: string; items: [string, string][] }[] = [
       ['game.noInk', 'Mürekkep bitince görünen yazı'],
       ['game.tap', 'Telefonda “Oynamak için dokun”'],
       ['game.exit', 'Telefonda oyundan çıkma düğmesi (ekran okuyucu)'],
+      ['game.done', 'Bölüm sonu kartının başlığı'],
       ['game.result', 'Sonuç yazısı ({n} kumbaradaki, {total} toplam kurabiye)'],
       ['game.again', '“Tekrar oyna” butonu'],
       ['game.stage', 'Oyun alanının açıklaması (ekran okuyucu)'],
