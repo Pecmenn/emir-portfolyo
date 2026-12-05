@@ -306,7 +306,15 @@ function Layer({ L, geo, index, setRef }: { L: SceneLayer; geo: Geo; index: numb
 
   const layer = (
     <div ref={setRef} style={style} className={`${L.kind === 'text' ? 'scene-text' : ''} ${L.align === 'center' ? 'text-center' : ''}`}>
-      <LayerBody L={L} geo={geo} w={w} />
+      {L.hover === 'bubble' ? (
+        <div className="scene-bubble">
+          <div className="scene-bubble-in">
+            <LayerBody L={L} geo={geo} w={w} />
+          </div>
+        </div>
+      ) : (
+        <LayerBody L={L} geo={geo} w={w} />
+      )}
     </div>
   );
   // Sahne dikeyde kırpmaz (bkz. .scene-stage). Tam ekran katman yakınlaşınca komşu sahneye taşmasın;

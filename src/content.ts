@@ -160,6 +160,8 @@ export type SceneLayer = {
   // Bütün sahneyi kaplayan fotoğrafta kırpmanın odağı [0-1, 0-1]
   focus?: number[];
   radius?: number;
+  // Fareyle üzerine gelince: 'bubble' katman hafifçe kalkar ve bir kez baloncuk gibi esner (index.css .scene-bubble)
+  hover?: 'bubble';
   kicker?: Text;
   title?: Text;
   text?: Text;

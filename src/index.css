@@ -425,6 +425,47 @@ body {
   mask-image: var(--fade);
 }
 
+/* Sahne katmanında hover: 'bubble' — fareyle üzerine gelince katman hafifçe kalkar ve bir kez baloncuk gibi esner.
+   Dış kutu kalkmayı geçişle yapar (bırakınca yumuşakça iner), iç kutu esnemeyi kimlikle (1, 1) biten bir animasyonla
+   yapar; böylece fare çekilince sıçrama olmaz. Katmanın kendi transform'u kaydırma hareketine ait, ona dokunulmaz. */
+.scene-bubble,
+.scene-bubble-in {
+  position: absolute;
+  inset: 0;
+  transform-origin: 50% 92%;
+}
+@media (hover: hover) and (pointer: fine) {
+  .scene-bubble {
+    transition: transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+  .scene-bubble:hover {
+    transform: translateY(-2.5%) scale(1.04);
+  }
+  .scene-bubble:hover > .scene-bubble-in {
+    animation: scene-bubble 0.65s ease-out;
+  }
+}
+@keyframes scene-bubble {
+  30% {
+    transform: scale(1.05, 0.95);
+  }
+  55% {
+    transform: scale(0.97, 1.03);
+  }
+  78% {
+    transform: scale(1.012, 0.99);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .scene-bubble,
+  .scene-bubble:hover,
+  .scene-bubble:hover > .scene-bubble-in {
+    transform: none;
+    transition: none;
+    animation: none;
+  }
+}
+
 /* Proje kapağı: alttan perde gibi açılır, görsel hafifçe küçülerek yerine oturur */
 .soft-cover {
   clip-path: inset(100% 0 0 0 round 22px);
