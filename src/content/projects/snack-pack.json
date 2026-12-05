@@ -303,334 +303,6 @@
           }
         },
         {
-          "kind": "photo",
-          "src": "/images/snack-pack/sahne/kurabiye-01.webp",
-          "width": 71,
-          "height": 72,
-          "box": [
-            96,
-            110,
-            74
-          ],
-          "z": 1,
-          "motion": {
-            "from": [
-              0,
-              -520,
-              -130,
-              1,
-              1
-            ],
-            "to": [
-              0,
-              0,
-              10,
-              1,
-              1
-            ],
-            "start": -0.75,
-            "end": 0.05,
-            "out": {
-              "to": [
-                0,
-                220,
-                70,
-                1,
-                0
-              ],
-              "start": 0.7,
-              "end": 0.98
-            }
-          },
-          "m": {
-            "box": [
-              312,
-              54,
-              52
-            ]
-          }
-        },
-        {
-          "kind": "photo",
-          "src": "/images/snack-pack/sahne/kurabiye-06.webp",
-          "width": 71,
-          "height": 72,
-          "box": [
-            430,
-            96,
-            58
-          ],
-          "z": 1,
-          "motion": {
-            "from": [
-              0,
-              -520,
-              -160,
-              1,
-              1
-            ],
-            "to": [
-              0,
-              0,
-              -20,
-              1,
-              1
-            ],
-            "start": -0.7,
-            "end": 0.1,
-            "out": {
-              "to": [
-                0,
-                220,
-                40,
-                1,
-                0
-              ],
-              "start": 0.75,
-              "end": 1.03
-            }
-          },
-          "m": {
-            "box": [
-              40,
-              84,
-              40
-            ]
-          }
-        },
-        {
-          "kind": "photo",
-          "src": "/images/snack-pack/sahne/kurabiye-04.webp",
-          "width": 93,
-          "height": 91,
-          "box": [
-            1196,
-            104,
-            86
-          ],
-          "z": 1,
-          "motion": {
-            "from": [
-              0,
-              -520,
-              -125,
-              1,
-              1
-            ],
-            "to": [
-              0,
-              0,
-              15,
-              1,
-              1
-            ],
-            "start": -0.73,
-            "end": 0.07,
-            "out": {
-              "to": [
-                0,
-                220,
-                75,
-                1,
-                0
-              ],
-              "start": 0.72,
-              "end": 1
-            }
-          },
-          "m": {
-            "box": [
-              300,
-              560,
-              60
-            ]
-          }
-        },
-        {
-          "kind": "photo",
-          "src": "/images/snack-pack/sahne/kurabiye-09.webp",
-          "width": 71,
-          "height": 72,
-          "box": [
-            1470,
-            330,
-            64
-          ],
-          "z": 1,
-          "motion": {
-            "from": [
-              0,
-              -520,
-              -145,
-              1,
-              1
-            ],
-            "to": [
-              0,
-              0,
-              -5,
-              1,
-              1
-            ],
-            "start": -0.67,
-            "end": 0.13,
-            "out": {
-              "to": [
-                0,
-                220,
-                55,
-                1,
-                0
-              ],
-              "start": 0.7799999999999999,
-              "end": 1.06
-            }
-          },
-          "m": {
-            "box": [
-              34,
-              600,
-              46
-            ]
-          }
-        },
-        {
-          "kind": "photo",
-          "src": "/images/snack-pack/sahne/kurabiye-03.webp",
-          "width": 71,
-          "height": 72,
-          "box": [
-            1350,
-            720,
-            78
-          ],
-          "z": 1,
-          "motion": {
-            "from": [
-              0,
-              -520,
-              -110,
-              1,
-              1
-            ],
-            "to": [
-              0,
-              0,
-              30,
-              1,
-              1
-            ],
-            "start": -0.71,
-            "end": 0.09,
-            "out": {
-              "to": [
-                0,
-                220,
-                90,
-                1,
-                0
-              ],
-              "start": 0.74,
-              "end": 1.02
-            }
-          },
-          "m": {
-            "hide": true
-          }
-        },
-        {
-          "kind": "photo",
-          "src": "/images/snack-pack/sahne/kurabiye-11.webp",
-          "width": 71,
-          "height": 72,
-          "box": [
-            720,
-            770,
-            60
-          ],
-          "z": 1,
-          "motion": {
-            "from": [
-              0,
-              -520,
-              -165,
-              1,
-              1
-            ],
-            "to": [
-              0,
-              0,
-              -25,
-              1,
-              1
-            ],
-            "start": -0.65,
-            "end": 0.15000000000000002,
-            "out": {
-              "to": [
-                0,
-                220,
-                35,
-                1,
-                0
-              ],
-              "start": 0.7999999999999999,
-              "end": 1.08
-            }
-          },
-          "m": {
-            "box": [
-              190,
-              630,
-              40
-            ]
-          }
-        },
-        {
-          "kind": "photo",
-          "src": "/images/snack-pack/sahne/kurabiye-07.webp",
-          "width": 71,
-          "height": 72,
-          "box": [
-            210,
-            690,
-            68
-          ],
-          "z": 1,
-          "motion": {
-            "from": [
-              0,
-              -520,
-              -135,
-              1,
-              1
-            ],
-            "to": [
-              0,
-              0,
-              5,
-              1,
-              1
-            ],
-            "start": -0.69,
-            "end": 0.11,
-            "out": {
-              "to": [
-                0,
-                220,
-                65,
-                1,
-                0
-              ],
-              "start": 0.76,
-              "end": 1.04
-            }
-          },
-          "m": {
-            "hide": true
-          }
-        },
-        {
           "kind": "para",
           "box": [
             150,
@@ -799,12 +471,12 @@
           "kind": "svg",
           "box": [
             100,
-            716,
+            580,
             480,
             48
           ],
           "at": [
-            0.05
+            -0.12
           ],
           "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 48\"><rect x=\"0\" y=\"0\" width=\"48\" height=\"48\" rx=\"12\" fill=\"#EDCF9F\"/><rect x=\"54\" y=\"0\" width=\"48\" height=\"48\" rx=\"12\" fill=\"#E9C58A\"/><rect x=\"108\" y=\"0\" width=\"48\" height=\"48\" rx=\"12\" fill=\"#D8A15B\"/><rect x=\"162\" y=\"0\" width=\"48\" height=\"48\" rx=\"12\" fill=\"#E06E30\"/><rect x=\"216\" y=\"0\" width=\"48\" height=\"48\" rx=\"12\" fill=\"#B34214\"/><rect x=\"270\" y=\"0\" width=\"48\" height=\"48\" rx=\"12\" fill=\"#A7370E\"/><rect x=\"324\" y=\"0\" width=\"48\" height=\"48\" rx=\"12\" fill=\"#9D472B\"/><rect x=\"378\" y=\"0\" width=\"48\" height=\"48\" rx=\"12\" fill=\"#7F341C\"/><rect x=\"432\" y=\"0\" width=\"48\" height=\"48\" rx=\"12\" fill=\"#551D0B\"/></svg>",
           "m": {
@@ -1174,13 +846,13 @@
         },
         {
           "kind": "photo",
-          "src": "/images/snack-pack/sahne/ui-murekkep.webp",
-          "width": 100,
-          "height": 100,
+          "src": "/images/snack-pack/sahne/ui-ses.webp",
+          "width": 93,
+          "height": 82,
           "box": [
-            928,
-            427,
-            38
+            926,
+            421,
+            51
           ],
           "motion": {
             "from": [
@@ -1206,13 +878,13 @@
         },
         {
           "kind": "photo",
-          "src": "/images/snack-pack/sahne/ui-ok.webp",
-          "width": 84,
-          "height": 108,
+          "src": "/images/snack-pack/sahne/ui-ses-kapali.webp",
+          "width": 107,
+          "height": 77,
           "box": [
-            992,
-            424,
-            32
+            999,
+            422,
+            59
           ],
           "motion": {
             "from": [
@@ -1242,8 +914,8 @@
           "width": 77,
           "height": 76,
           "box": [
-            1050,
-            425,
+            1080,
+            423,
             40
           ],
           "motion": {
@@ -1718,8 +1390,8 @@
             0.1
           ],
           "kicker": {
-            "tr": "Kumbara",
-            "en": "Piggy bank"
+            "tr": "Domuz",
+            "en": "Pig"
           },
           "accent": "#551D0B",
           "m": {
