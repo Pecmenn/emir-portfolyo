@@ -10,8 +10,8 @@
   "cover": "/images/snack-pack/cover.webp",
   "coverFocus": 74,
   "summary": {
-    "tr": "Oyuncunun çizdiği yollarla kurabiyeleri kumbaraya yönlendirdiği, fizik tabanlı hiper-casual bir mobil bulmaca.",
-    "en": "A hyper-casual physics puzzle in which players draw paths to guide cookies into a piggy bank."
+    "tr": "Çizgini çek, kumbarayı doyur: kurabiyelerin gerçek fizikle yağdığı hiper-casual bir mobil bulmaca.",
+    "en": "Draw your way, feed the bank: a hyper-casual mobile puzzle where cookies rain down with real physics."
   },
   "client": "Asteri Game Studio",
   "role": {
@@ -23,8 +23,8 @@
     "en": "Level design, UI design, asset design"
   },
   "intro": {
-    "tr": "Snack Pack: Cookies Rush’ta oyuncu ekrana çizdiği çizgilerle kurabiyelere yol açıyor. Serbest bırakılan kurabiyeler gerçek fizikle hareket ediyor; engelleri aşıp kumbaraya ulaşan her kurabiye yıldız puanını artırıyor.",
-    "en": "In Snack Pack: Cookies Rush, players draw lines on the screen to open paths for the cookies. Released cookies move with real physics; every cookie that clears the obstacles and reaches the piggy bank raises the star rating."
+    "tr": "Kurabiyeler yağıyor, kumbara aç! Snack Pack: Cookies Rush’ta parmağınla bir yol çiziyorsun, kurabiyeler gerçek fizikle yuvarlanıp sekiyor. Kumbaraya giren her kurabiye seni yıldızlara biraz daha yaklaştırıyor.",
+    "en": "Cookies are falling and the bank is hungry! In Snack Pack: Cookies Rush you draw a path with one finger and the cookies roll and bounce with real physics. Every cookie that lands in the bank brings you closer to the stars."
   },
   "gallery": [
     {
@@ -224,13 +224,13 @@
           },
           "accent": "#E06E30",
           "title": {
-            "tr": "Çizgiyi oyuncu\nçeker, gerisini\nfizik yönetir.",
-            "en": "Players draw\nthe line, physics\ndoes the rest."
+            "tr": "Çizgini çek,\nkumbarayı doyur!",
+            "en": "Draw your way,\nfeed the bank!"
           },
           "size": 80,
           "text": {
-            "tr": "Snack Pack: Cookies Rush, Asteri Game Studio’nun hiper-casual mobil bulmacası. Oyuncu ekrana çizdiği yollarla, gerçek fizikle hareket eden kurabiyeleri kumbaraya yönlendiriyor. Bölüm, arayüz ve asset tasarımı.",
-            "en": "Snack Pack: Cookies Rush is a hyper-casual mobile puzzle by Asteri Game Studio. Players draw paths that steer physics-driven cookies into a piggy bank. Level, UI and asset design."
+            "tr": "Kurabiyeler yağıyor, kumbara aç! Snack Pack: Cookies Rush’ta parmağınla bir yol çiziyorsun, gerisini gerçek fizik hallediyor. Asteri Game Studio’nun hiper-casual mobil bulmacası için bölüm, arayüz ve asset tasarımı.",
+            "en": "Cookies are falling and the bank is hungry! In Snack Pack: Cookies Rush you draw one path and real physics does the rest. Level, UI and asset design for Asteri Game Studio’s hyper-casual mobile puzzle."
           },
           "m": {
             "box": [
@@ -264,11 +264,11 @@
             },
             {
               "tr": "Bırak",
-              "en": "Release"
+              "en": "Drop"
             },
             {
-              "tr": "Topla",
-              "en": "Collect"
+              "tr": "Doyur",
+              "en": "Feed"
             }
           ],
           "m": {
@@ -643,8 +643,8 @@
             0.72
           ],
           "text": {
-            "tr": "Temel döngü üç adımdan oluşuyor: kurabiyeler yukarıdan dökülüyor, oyuncu sınırlı mürekkeple yol çiziyor, kumbaraya ulaşan kurabiye sayısı yıldızı belirliyor. Zorluğu borular, eğik çubuklar ve mürekkep sınırı artırıyor.",
-            "en": "The core loop has three steps: cookies pour from above, the player draws paths with limited ink, and the number of cookies that reach the piggy bank sets the star rating. Pipes, tilted bars and the ink limit raise the difficulty."
+            "tr": "Kuralı basit, bırakması zor: kurabiyeler yukarıdan dökülür, sen mürekkep bitmeden yolu çizersin, kumbaraya giren her kurabiye seni yıldızlara biraz daha yaklaştırır. Borular ve eğik çubuklar da işin tatlı zorluğu.",
+            "en": "Easy to learn, hard to put down: cookies pour in, you draw the path before the ink runs out, and every cookie that makes it into the bank brings you closer to the stars. Pipes and tilted bars keep it deliciously tricky."
           },
           "m": {
             "box": [
@@ -690,18 +690,18 @@
             -0.3
           ],
           "kicker": {
-            "tr": "Oynanabilir demo",
-            "en": "Playable demo"
+            "tr": "Hemen oyna",
+            "en": "Play now"
           },
           "accent": "#E06E30",
           "title": {
-            "tr": "Bölüm 4’ü\nburada dene.",
-            "en": "Try level 4\nright here."
+            "tr": "Bölüm 4\nseni bekliyor!",
+            "en": "Level 4\nis waiting!"
           },
           "size": 80,
           "text": {
-            "tr": "Kumbaraya giden yolu çiz, ardından üstteki oka ya da alttaki düğmeye bas. Kumbaraya ulaşan her kurabiye yıldız çubuğunu doldurur; bölümde 120 kurabiye var.",
-            "en": "Draw a path to the piggy bank, then tap the arrow on top or the button below. Every cookie that lands fills the star bar; the level has 120 cookies."
+            "tr": "Yolu çiz, oka dokun, kurabiyeler yağsın! 120 kurabiyenin kaçını kumbaraya sokabileceksin? Giren her kurabiye yıldız çubuğunu biraz daha doldurur.",
+            "en": "Draw the path, tap the arrow and let the cookies rain! How many of the 120 can you get into the bank? Every cookie fills the star bar a little more."
           },
           "m": {
             "box": [
@@ -777,13 +777,13 @@
           },
           "accent": "#E06E30",
           "title": {
-            "tr": "Tema odaklı\nUI kiti.",
-            "en": "Themed\nUI kit."
+            "tr": "Fırından\nyeni çıktı.",
+            "en": "Fresh out\nof the oven."
           },
           "size": 80,
           "text": {
-            "tr": "Düğmeler, güçlendiriciler, yıldızlar ve bölüm sonu paneli kurabiye temasından türetildi: tırtıklı bisküvi kenarlar, çikolata dolgular ve hamurdan bitter çikolataya dokuz tonluk bir palet.",
-            "en": "Buttons, power-ups, stars and the level-end panel all come from the cookie theme: scalloped biscuit edges, chocolate fills and a nine-shade palette."
+            "tr": "Tırtıklı bisküvi düğmeler, çikolata ikonlar, damla çikolatalı yıldızlar ve hamurdan bittere dokuz tonluk palet. Her ekran aynı tariften.",
+            "en": "Scalloped biscuit buttons, chocolate icons, choc-chip stars and a nine-shade palette from dough to dark chocolate. Every screen, one recipe."
           },
           "m": {
             "box": [
@@ -1522,13 +1522,13 @@
           "color": "#2B1108",
           "ink": "rgba(43,17,8,.84)",
           "title": {
-            "tr": "Kumbara\nkarakterler.",
-            "en": "Piggy-bank\ncharacters."
+            "tr": "Kumbaralar\nacıktı!",
+            "en": "The banks\nare hungry!"
           },
           "size": 84,
           "text": {
-            "tr": "Her bölümün sonunda kurabiyeleri bir kumbara karakteri karşılıyor: tavşan, panda, domuz ve tilki. Dördü aynı yuvarlak gövdeyi paylaşıyor, renkleriyle ayrışıyor.",
-            "en": "Each level ends with a piggy-bank character catching the cookies: a bunny, a panda, a pig and a fox. All four share one rounded body and differ by colour."
+            "tr": "Her bölümde kurabiyeleri bir kumbara bekliyor: tavşan, panda, domuz ya da tilki. Dördü de yuvarlak, dördü de tatlı ve hiçbiri kurabiyeye doymuyor.",
+            "en": "In every level a piggy bank is waiting for cookies: a bunny, a panda, a pig or a fox. All four are round, all four are cute, and none of them ever gets enough."
           },
           "m": {
             "box": [
@@ -1821,8 +1821,8 @@
           },
           "accent": "#EDCF9F",
           "title": {
-            "tr": "Yirmi bölüm,\niki tema.",
-            "en": "Twenty levels,\ntwo themes."
+            "tr": "Yirmi bölüm,\nyirmi tuzak.",
+            "en": "Twenty levels,\ntwenty traps."
           },
           "size": 70,
           "m": {
@@ -1848,8 +1848,8 @@
           "textSize": 21,
           "ink": "rgba(241,233,222,.88)",
           "text": {
-            "tr": "21–40. bölümler iki temada kuruldu: balonlu kırmızı sahne ve sarı sahne. Her bölümde döküm noktası, kumbaranın konumu ve kurabiye sayısı değişiyor; borular ve çubuklar yolu daraltıyor.",
-            "en": "Levels 21–40 are built on two themes: the red balloon stage and the yellow stage. Each level changes the pouring point, the piggy bank’s position and the cookie count, while pipes and bars narrow the path."
+            "tr": "21–40. bölümler iki sahnede geçiyor: balonlu kırmızı sahne ve sarı sahne. Döküm noktası kayıyor, kumbara yer değiştiriyor, kurabiyeler çoğalıyor; borular ve çubuklar da yolu her seferinde biraz daha daraltıyor.",
+            "en": "Levels 21–40 play out on two stages: red with balloons, and bright yellow. The pour point shifts, the bank moves, the cookie count climbs, and pipes and bars squeeze the path a little tighter every time."
           },
           "m": {
             "hide": true
@@ -3015,13 +3015,13 @@
           },
           "accent": "#E06E30",
           "title": {
-            "tr": "Google Play\nvitrini.",
-            "en": "Google Play\nlisting."
+            "tr": "İlk ısırıkta\naşk.",
+            "en": "Love at\nfirst bite."
           },
           "size": 80,
           "text": {
-            "tr": "Google Play sayfası için hazırlanan tanıtım görselleri. Her görsel oyunun tek bir eylemini öne çıkarıyor: yol çizmek, kumbarayı doldurmak, ödülleri toplamak.",
-            "en": "Promotional screenshots for the Google Play listing. Each one highlights a single action: drawing a path, filling the piggy bank, collecting rewards."
+            "tr": "Google Play vitrini için hazırlanan görseller oyunu tek bakışta anlatıyor: Yolunu çiz! Kumbarayı doyur! Güçlendiricileri kullan! Ödülleri topla!",
+            "en": "The Google Play screenshots sell the game at a glance: Draw your way! Feed the bank! Use boosters! Collect awards!"
           },
           "m": {
             "box": [
@@ -3304,13 +3304,13 @@
           },
           "accent": "#EDCF9F",
           "title": {
-            "tr": "Dört kişilik\nsanat ekibi.",
-            "en": "Four-person\nart team."
+            "tr": "Dört kişilik\nfırın ekibi.",
+            "en": "Four-person\nbakery crew."
           },
           "size": 96,
           "text": {
-            "tr": "Proje, Asteri Game Studio’nun dört kişilik sanat ekibiyle üretildi. Arayüz, karakter ve asset’ler Photoshop’ta hazırlandı; bölümler Unity’de kuruldu, Google Play tanıtım videosu After Effects’te kurgulandı.",
-            "en": "The project was produced with Asteri Game Studio’s four-person art team. UI, characters and assets were made in Photoshop, levels were built in Unity, and the Google Play trailer was edited in After Effects."
+            "tr": "Snack Pack, Asteri Game Studio’nun dört kişilik sanat ekibinin fırınından çıktı. Arayüz, karakter ve asset’ler Photoshop’ta yoğruldu, bölümler Unity’de pişti, Google Play tanıtım videosu After Effects’te süslendi.",
+            "en": "Snack Pack was baked by Asteri Game Studio’s four-person art team. UI, characters and assets were kneaded in Photoshop, levels were baked in Unity, and the Google Play trailer got its icing in After Effects."
           },
           "m": {
             "box": [
