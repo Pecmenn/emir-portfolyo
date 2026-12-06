@@ -41,9 +41,9 @@ export default function Screen({ stop, data, number }: { stop: SagaStop; data: S
           </div>
           <div className="sg-cover-cast" aria-hidden>
             <div className="sg-cover-team">
+              <img src={items[2].image} alt="" className="sg-c-pet" />
               <img src={items[1].image} alt="" className="sg-c-pet" />
               <img src={items[0].image} alt="" className="sg-c-hero" />
-              <img src={items[2].image} alt="" className="sg-c-pet" />
             </div>
             <div className="sg-cover-foes">
               {items.slice(3).map((it) => (
@@ -241,13 +241,12 @@ export default function Screen({ stop, data, number }: { stop: SagaStop; data: S
         <div className="sg-layout sg-stack">
           {card}
           <ul className="sg-shots">
-            {items.slice(0, 6).map((it, i) => (
+            {items.map((it, i) => (
               <li key={it.image} className="sg-pop" style={at(0.08 + i * 0.075, { '--n': i - 2.5 })}>
                 <img src={it.image} alt="" />
               </li>
             ))}
           </ul>
-          <img src={items[6].image} alt="" className="sg-store-page sg-pop" style={at(0.6)} />
         </div>
       );
 
@@ -266,9 +265,9 @@ export default function Screen({ stop, data, number }: { stop: SagaStop; data: S
             {t(stop.title)}
           </h2>
           <div className="sg-win-team sg-pop" style={at(0.48)} aria-hidden>
+            <img src={dragon.image} alt="" />
             <img src={griffin.image} alt="" />
             <img src={hero.image} alt="" className="sg-c-hero" />
-            <img src={dragon.image} alt="" />
           </div>
           <div className="sg-win-foot sg-pop" style={at(0.54)}>
             <img src={logo.image} alt="Mystic Match: Warrior Quest" />
