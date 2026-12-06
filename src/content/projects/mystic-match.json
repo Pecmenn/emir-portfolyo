@@ -26,154 +26,800 @@
     "tr": "Mystic Match: Warrior Quest, bulmaca ile rol yapma ilerlemesini bir araya getiren bir mobil oyun. Oyuncu Kadim Savaşçılar Loncası’na katılıyor, silahları eşleştirerek düşmanlara saldırıyor; her aşamada daha güçlü rakiplerle karşılaşıp yeni yetenekler ve efsanevi zırhlar kazanıyor.",
     "en": "Mystic Match: Warrior Quest brings puzzle play and role-playing progression together. Players join the Ancient Warrior Guild and match weapons to attack enemies; each stage brings tougher foes, new abilities and legendary armour."
   },
-  "gallery": [
-    {
-      "type": "chapter",
-      "title": {
-        "tr": "Arayüz ve harita",
-        "en": "Interface & map"
-      },
-      "text": {
-        "tr": "Bölüm haritası ve antik dünyaya uygun UI kiti.",
-        "en": "The level map and a UI kit built for an ancient-world setting."
-      }
-    },
-    {
-      "type": "full",
-      "image": "/images/mystic-match/03.webp"
-    },
-    {
-      "type": "chapter",
-      "title": {
-        "tr": "Karakterler ve özelleştirme",
-        "en": "Characters & customization"
-      },
-      "text": {
-        "tr": "Oyuncu karakteri, zırh setleri, evcil hayvanlar ve düşman kadrosu.",
-        "en": "The player character, armour sets, pets and the enemy roster."
-      }
-    },
-    {
-      "type": "flock",
-      "title": {
-        "tr": "Zırhlar ve evcil hayvanlar",
-        "en": "Armour sets and pets"
-      },
-      "text": {
-        "tr": "Oyuncu karakteri; Neptün, Jüpiter ve Mars zırh setleri; grifon ve ejderha evcil hayvanları.",
-        "en": "The player character, the Neptune, Jupiter and Mars armour sets, and the griffin and dragon pets."
-      },
-      "images": [
-        "/images/mystic-match/karakter/01.webp",
-        "/images/mystic-match/karakter/02.webp",
-        "/images/mystic-match/karakter/03.webp",
-        "/images/mystic-match/karakter/04.webp",
-        "/images/mystic-match/karakter/05.webp",
-        "/images/mystic-match/karakter/06.webp"
-      ],
-      "layout": "grid",
-      "alt": {
-        "tr": "Mystic Match karakteri",
-        "en": "Mystic Match character"
-      }
-    },
-    {
-      "type": "flock",
-      "title": {
-        "tr": "Düşman kadrosu",
-        "en": "The enemy roster"
-      },
-      "text": {
-        "tr": "Oyuncunun karşısına çıkan on düşman, her biri kendi kartında.",
-        "en": "Ten enemies the player faces, each on its own card."
-      },
-      "images": [
-        "/images/mystic-match/dusman/01.webp",
-        "/images/mystic-match/dusman/02.webp",
-        "/images/mystic-match/dusman/03.webp",
-        "/images/mystic-match/dusman/04.webp",
-        "/images/mystic-match/dusman/05.webp",
-        "/images/mystic-match/dusman/06.webp",
-        "/images/mystic-match/dusman/07.webp",
-        "/images/mystic-match/dusman/08.webp",
-        "/images/mystic-match/dusman/09.webp",
-        "/images/mystic-match/dusman/10.webp"
-      ],
-      "layout": "fan",
-      "alt": {
-        "tr": "Mystic Match düşman kartı",
-        "en": "Mystic Match enemy card"
-      }
-    },
-    {
-      "type": "flock",
-      "title": {
-        "tr": "Harita için 3D yapılar",
-        "en": "3D buildings for the map"
-      },
-      "text": {
-        "tr": "Bölüm haritası için Blender’da modellenen tapınak, kolezyum, su kemeri ve değirmen gibi on iki yapı.",
-        "en": "Twelve buildings modelled in Blender for the level map, from temples and a colosseum to an aqueduct and a mill."
-      },
-      "images": [
-        "/images/mystic-match/yapi/01.webp",
-        "/images/mystic-match/yapi/02.webp",
-        "/images/mystic-match/yapi/03.webp",
-        "/images/mystic-match/yapi/04.webp",
-        "/images/mystic-match/yapi/05.webp",
-        "/images/mystic-match/yapi/06.webp",
-        "/images/mystic-match/yapi/07.webp",
-        "/images/mystic-match/yapi/08.webp",
-        "/images/mystic-match/yapi/09.webp",
-        "/images/mystic-match/yapi/10.webp",
-        "/images/mystic-match/yapi/11.webp",
-        "/images/mystic-match/yapi/12.webp"
-      ],
-      "layout": "grid",
-      "alt": {
-        "tr": "Mystic Match 3D yapı modeli",
-        "en": "Mystic Match 3D building model"
-      }
-    },
-    {
-      "type": "chapter",
-      "title": {
-        "tr": "Mağaza görselleri",
-        "en": "Store visuals"
-      },
-      "text": {
-        "tr": "Oyunu Google Play sayfasında anlatan tanıtım görselleri.",
-        "en": "Promotional visuals that present the game on its Google Play page."
-      }
-    },
-    {
-      "type": "pan",
-      "title": {
-        "tr": "Google Play görselleri",
-        "en": "Google Play visuals"
-      },
-      "text": {
-        "tr": "Harita, silah birleştirme, zırh, evcil hayvan, ödül ve silah koleksiyonunu anlatan altı görsel ve mağaza sayfası.",
-        "en": "Six visuals on the map, weapon merging, armour, pets, rewards and the weapon collection, plus the store page."
-      },
-      "images": [
-        "/images/mystic-match/magaza/01.webp",
-        "/images/mystic-match/magaza/02.webp",
-        "/images/mystic-match/magaza/03.webp",
-        "/images/mystic-match/magaza/04.webp",
-        "/images/mystic-match/magaza/05.webp",
-        "/images/mystic-match/magaza/06.webp",
-        "/images/mystic-match/magaza/07.webp"
-      ],
-      "alt": {
-        "tr": "Mystic Match Google Play görseli",
-        "en": "Mystic Match Google Play visual"
-      }
-    }
-  ],
-  "canvas": "#ECECEC",
+  "gallery": [],
+  "canvas": "#241310",
   "featured": true,
   "areas": [
     "design"
-  ]
+  ],
+  "sceneFont": "Cinzel:wght@700;800;900&family=Nunito:wght@500;600;700;800",
+  "saga": {
+    "label": {
+      "tr": "Mystic Match: bölüm haritasında yürüyüş",
+      "en": "Mystic Match: a walk through the saga map"
+    },
+    "level": {
+      "tr": "Bölüm",
+      "en": "Level"
+    },
+    "skip": {
+      "tr": "Bölüme git:",
+      "en": "Go to level"
+    },
+    "arena": "/images/mystic-match/saga/arena.webp",
+    "map": {
+      "image": "/images/mystic-match/saga/harita.webp",
+      "width": 1600,
+      "height": 2927
+    },
+    "path": [
+      [
+        800,
+        2927
+      ],
+      [
+        770,
+        2800
+      ],
+      [
+        740,
+        2680
+      ],
+      [
+        780,
+        2540
+      ],
+      [
+        850,
+        2440
+      ],
+      [
+        890,
+        2340
+      ],
+      [
+        900,
+        2240
+      ],
+      [
+        850,
+        2140
+      ],
+      [
+        790,
+        2060
+      ],
+      [
+        740,
+        1980
+      ],
+      [
+        750,
+        1880
+      ],
+      [
+        780,
+        1780
+      ],
+      [
+        770,
+        1660
+      ],
+      [
+        750,
+        1560
+      ],
+      [
+        780,
+        1460
+      ],
+      [
+        840,
+        1380
+      ],
+      [
+        880,
+        1300
+      ],
+      [
+        890,
+        1180
+      ],
+      [
+        850,
+        1080
+      ],
+      [
+        800,
+        980
+      ],
+      [
+        800,
+        880
+      ],
+      [
+        780,
+        800
+      ],
+      [
+        740,
+        720
+      ],
+      [
+        730,
+        620
+      ],
+      [
+        770,
+        540
+      ],
+      [
+        800,
+        440
+      ],
+      [
+        840,
+        360
+      ],
+      [
+        880,
+        260
+      ],
+      [
+        860,
+        180
+      ],
+      [
+        880,
+        80
+      ],
+      [
+        890,
+        0
+      ]
+    ],
+    "logo": "/images/mystic-match/saga/logo.webp",
+    "heroes": [
+      "/images/mystic-match/saga/kahraman.webp",
+      "/images/mystic-match/saga/kahraman-mars.webp"
+    ],
+    "pets": [
+      "/images/mystic-match/saga/grifon.webp",
+      "/images/mystic-match/saga/ejderha.webp"
+    ],
+    "stops": [
+      {
+        "kind": "cover",
+        "at": 2927,
+        "length": 80,
+        "kicker": {
+          "tr": "Bulmaca × RPG",
+          "en": "Puzzle × RPG"
+        },
+        "title": {
+          "tr": "Silahları eşleştir, efsaneni kur.",
+          "en": "Match weapons, forge your legend."
+        },
+        "text": {
+          "tr": "Kaydır, haritaya çık.",
+          "en": "Scroll to enter the map."
+        },
+        "items": [
+          {
+            "image": "/images/mystic-match/saga/kahraman.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/grifon.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/ejderha.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/dusman-aslan.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/dusman-ork.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/dusman-ahtapot.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/dusman-trol.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/dusman-tepegoz.webp"
+          }
+        ]
+      },
+      {
+        "kind": "guild",
+        "at": 2660,
+        "length": 110,
+        "walk": 45,
+        "flag": {
+          "tr": "Lonca",
+          "en": "The guild"
+        },
+        "title": {
+          "tr": "Kadim Savaşçılar\nLoncası",
+          "en": "The Ancient\nWarrior Guild"
+        },
+        "text": {
+          "tr": "Oyuncu loncaya katılıyor, silahları eşleştirerek düşmanlara saldırıyor ve ilerledikçe yeni yetenekler, efsanevi zırhlar kazanıyor.",
+          "en": "The player joins the guild, matches weapons to attack enemies and earns new abilities and legendary armour along the way."
+        },
+        "note": {
+          "tr": "Asteri Game Studio sanat ekibi işi",
+          "en": "Work of the Asteri Game Studio art team"
+        },
+        "items": [
+          {
+            "label": {
+              "tr": "Photoshop",
+              "en": "Photoshop"
+            },
+            "code": "Ps",
+            "text": {
+              "tr": "Arayüz, karakter, asset ve mağaza görselleri",
+              "en": "UI, characters, assets and store visuals"
+            }
+          },
+          {
+            "label": {
+              "tr": "Blender",
+              "en": "Blender"
+            },
+            "code": "Bl",
+            "text": {
+              "tr": "Bölüm haritası ve yapılar",
+              "en": "The saga map and its buildings"
+            }
+          },
+          {
+            "label": {
+              "tr": "After Effects",
+              "en": "After Effects"
+            },
+            "code": "Ae",
+            "text": {
+              "tr": "Google Play tanıtım videosu",
+              "en": "The Google Play promo video"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "match",
+        "at": 2320,
+        "length": 190,
+        "walk": 45,
+        "flag": {
+          "tr": "İlk dövüş",
+          "en": "First fight"
+        },
+        "title": {
+          "tr": "Eşleştir,\nbirleştir, vur.",
+          "en": "Match,\nmerge, strike."
+        },
+        "text": {
+          "tr": "Aynı silahlar bir araya gelince güçleniyor ve karşıdaki düşmana saldırıya dönüşüyor.",
+          "en": "Identical weapons combine into something stronger and turn into an attack on the enemy."
+        },
+        "note": {
+          "tr": "Kaydırdıkça oynayan temsili bir hamle",
+          "en": "An illustrative move that plays as you scroll"
+        },
+        "steps": [
+          0.2,
+          0.38,
+          0.54,
+          0.74
+        ],
+        "messages": [
+          {
+            "tr": "Üç kılıç yan yana",
+            "en": "Three swords side by side"
+          },
+          {
+            "tr": "Seç",
+            "en": "Select"
+          },
+          {
+            "tr": "Birleştir",
+            "en": "Merge"
+          },
+          {
+            "tr": "Saldır!",
+            "en": "Attack!"
+          },
+          {
+            "tr": "Düşman devrildi",
+            "en": "Enemy down"
+          }
+        ],
+        "items": [
+          {
+            "image": "/images/mystic-match/saga/silah-kilic.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/silah-pala.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/kahraman.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/dusman-ork.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/silah-hancer.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/silah-balta.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/silah-cift-balta.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/silah-gurz.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/silah-cekic.webp"
+          }
+        ]
+      },
+      {
+        "kind": "arsenal",
+        "at": 2010,
+        "length": 120,
+        "walk": 40,
+        "flag": {
+          "tr": "Cephanelik",
+          "en": "Armoury"
+        },
+        "title": {
+          "tr": "On silah,\non renk",
+          "en": "Ten weapons,\nten colours"
+        },
+        "text": {
+          "tr": "Her silahın kendi rengi var: tahtada neyin neyle eşleşeceği bir bakışta okunuyor.",
+          "en": "Each weapon has its own colour, so what matches what reads at a glance on the board."
+        },
+        "items": [
+          {
+            "image": "/images/mystic-match/saga/silah-kilic.webp",
+            "label": {
+              "tr": "Kılıç",
+              "en": "Sword"
+            }
+          },
+          {
+            "image": "/images/mystic-match/saga/silah-hancer.webp",
+            "label": {
+              "tr": "Hançer",
+              "en": "Dagger"
+            }
+          },
+          {
+            "image": "/images/mystic-match/saga/silah-pala.webp",
+            "label": {
+              "tr": "Pala",
+              "en": "Scimitar"
+            }
+          },
+          {
+            "image": "/images/mystic-match/saga/silah-balta.webp",
+            "label": {
+              "tr": "Balta",
+              "en": "Axe"
+            }
+          },
+          {
+            "image": "/images/mystic-match/saga/silah-cift-balta.webp",
+            "label": {
+              "tr": "Çift balta",
+              "en": "Double axe"
+            }
+          },
+          {
+            "image": "/images/mystic-match/saga/silah-satir.webp",
+            "label": {
+              "tr": "Satır",
+              "en": "Cleaver"
+            }
+          },
+          {
+            "image": "/images/mystic-match/saga/silah-cekic.webp",
+            "label": {
+              "tr": "Çekiç",
+              "en": "Hammer"
+            }
+          },
+          {
+            "image": "/images/mystic-match/saga/silah-savas-cekici.webp",
+            "label": {
+              "tr": "Savaş çekici",
+              "en": "War hammer"
+            }
+          },
+          {
+            "image": "/images/mystic-match/saga/silah-cift-cekic.webp",
+            "label": {
+              "tr": "Çift çekiç",
+              "en": "Twin hammer"
+            }
+          },
+          {
+            "image": "/images/mystic-match/saga/silah-gurz.webp",
+            "label": {
+              "tr": "Gürz",
+              "en": "Mace"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "arena",
+        "at": 1700,
+        "length": 160,
+        "walk": 45,
+        "flag": {
+          "tr": "Arena",
+          "en": "Arena"
+        },
+        "title": {
+          "tr": "On düşman",
+          "en": "Ten enemies"
+        },
+        "text": {
+          "tr": "Her aşamada daha güçlü bir rakip. Hepsi kalın konturla ve uzaktan ayırt edilen siluetlerle çizildi.",
+          "en": "A tougher rival at every stage, drawn with a heavy outline and silhouettes that read from a distance."
+        },
+        "items": [
+          {
+            "image": "/images/mystic-match/saga/dusman-trol.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/dusman-tepegoz.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/dusman-boynuzlu.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/dusman-baltali.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/dusman-aslan.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/dusman-ork.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/dusman-iskelet.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/dusman-kedi.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/dusman-ahtapot.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/dusman-dazlak.webp"
+          }
+        ]
+      },
+      {
+        "kind": "armor",
+        "at": 1370,
+        "length": 210,
+        "walk": 45,
+        "flag": {
+          "tr": "Zırhhane",
+          "en": "Forge"
+        },
+        "title": {
+          "tr": "Tanrıların\nzırhları",
+          "en": "Armour of\nthe gods"
+        },
+        "text": {
+          "tr": "Gladyatör olarak başlayan karakter, ilerledikçe Neptün, Jüpiter ve Mars setlerini kuşanıyor.",
+          "en": "The character starts out as a gladiator and goes on to wear the Neptune, Jupiter and Mars sets."
+        },
+        "note": {
+          "tr": "Köşedeki görsel: animasyon için parçalarına ayrılmış karakter",
+          "en": "In the corner: the character split into parts for animation"
+        },
+        "steps": [
+          0.34,
+          0.54,
+          0.74
+        ],
+        "items": [
+          {
+            "image": "/images/mystic-match/saga/zirh-gladyator.webp",
+            "label": {
+              "tr": "Gladyatör",
+              "en": "Gladiator"
+            }
+          },
+          {
+            "image": "/images/mystic-match/saga/zirh-neptun.webp",
+            "label": {
+              "tr": "Neptün zırhı",
+              "en": "Neptune armour"
+            }
+          },
+          {
+            "image": "/images/mystic-match/saga/zirh-jupiter.webp",
+            "label": {
+              "tr": "Jüpiter zırhı",
+              "en": "Jupiter armour"
+            }
+          },
+          {
+            "image": "/images/mystic-match/saga/zirh-mars.webp",
+            "label": {
+              "tr": "Mars zırhı",
+              "en": "Mars armour"
+            }
+          },
+          {
+            "image": "/images/mystic-match/saga/parcalar.webp"
+          }
+        ]
+      },
+      {
+        "kind": "pets",
+        "at": 1060,
+        "length": 110,
+        "walk": 45,
+        "flag": {
+          "tr": "Yoldaşlar",
+          "en": "Companions"
+        },
+        "title": {
+          "tr": "Grifon ve\nejderha",
+          "en": "Griffin and\ndragon"
+        },
+        "text": {
+          "tr": "İki evcil hayvan savaşçıya katılıyor. Buradan sonra haritada da peşinden geliyorlar.",
+          "en": "Two pets join the warrior. From here on they follow along on the map too."
+        },
+        "items": [
+          {
+            "image": "/images/mystic-match/saga/grifon.webp",
+            "label": {
+              "tr": "Grifon",
+              "en": "Griffin"
+            }
+          },
+          {
+            "image": "/images/mystic-match/saga/ejderha.webp",
+            "label": {
+              "tr": "Ejderha",
+              "en": "Dragon"
+            }
+          }
+        ]
+      },
+      {
+        "kind": "build",
+        "at": 810,
+        "length": 190,
+        "walk": 45,
+        "flag": {
+          "tr": "Atölye",
+          "en": "Workshop"
+        },
+        "title": {
+          "tr": "Haritayı\nkurmak",
+          "en": "Building\nthe map"
+        },
+        "text": {
+          "tr": "Yürüdüğün harita Blender’da kuruldu: önce kutularla yerleşim, sonra tek tek modellenen yapılar, doku ve ışık.",
+          "en": "The map you are walking was built in Blender: a block layout first, then buildings modelled one by one, textures and light."
+        },
+        "messages": [
+          {
+            "tr": "Yerleşim taslağı",
+            "en": "Block layout"
+          },
+          {
+            "tr": "Son render",
+            "en": "Final render"
+          }
+        ],
+        "items": [
+          {
+            "image": "/images/mystic-match/saga/harita-taslak.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/harita-son.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/yapi-11.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/yapi-04.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/yapi-05.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/yapi-01.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/yapi-12.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/yapi-02.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/yapi-06.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/yapi-10.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/yapi-08.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/yapi-07.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/yapi-09.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/yapi-03.webp"
+          }
+        ]
+      },
+      {
+        "kind": "kit",
+        "at": 540,
+        "length": 130,
+        "walk": 40,
+        "flag": {
+          "tr": "Arayüz",
+          "en": "Interface"
+        },
+        "title": {
+          "tr": "Antik dünyanın\narayüzü",
+          "en": "An interface for\nthe ancient world"
+        },
+        "text": {
+          "tr": "Flama, parşömen ve mermer: düğmeler, güçlendiriciler, bölüm sonu armaları ve Greconian yazı tipi.",
+          "en": "Banners, scrolls and marble: buttons, boosters, end-of-level crests and the Greconian typeface."
+        },
+        "colors": [
+          "#E5AE2E",
+          "#F7960D",
+          "#B00A22",
+          "#9C0620",
+          "#2A62A2",
+          "#26548B",
+          "#E5DFDC",
+          "#CCC0BC",
+          "#C0B0AA",
+          "#8F8F8F",
+          "#828282",
+          "#6A6A6A"
+        ],
+        "items": [
+          {
+            "image": "/images/mystic-match/saga/ui-arma-zafer.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/ui-arma-yenilgi.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/ui-yildiz.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/ui-dugme-kirmizi.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/ui-dugme-sari.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/ui-takas.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/ui-reklamsiz.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/ui-parsomen-flama.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/ui-parsomen.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/ui-cubuk.webp"
+          }
+        ]
+      },
+      {
+        "kind": "store",
+        "at": 330,
+        "length": 140,
+        "walk": 40,
+        "flag": {
+          "tr": "Pazar yeri",
+          "en": "Marketplace"
+        },
+        "title": {
+          "tr": "Google Play’de",
+          "en": "On Google Play"
+        },
+        "text": {
+          "tr": "Harita, silah birleştirme, zırh, evcil hayvan, ödül ve silah koleksiyonunu anlatan altı mağaza görseli.",
+          "en": "Six store visuals on the map, weapon merging, armour, pets, rewards and the weapon collection."
+        },
+        "items": [
+          {
+            "image": "/images/mystic-match/saga/magaza-harita.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/magaza-birlestir.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/magaza-zirh.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/magaza-hayvan.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/magaza-odul.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/magaza-silah.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/magaza-sayfa.webp"
+          }
+        ]
+      },
+      {
+        "kind": "victory",
+        "at": 150,
+        "length": 120,
+        "walk": 40,
+        "flag": {
+          "tr": "Zafer",
+          "en": "Victory"
+        },
+        "title": {
+          "tr": "Zafer!",
+          "en": "Victory!"
+        },
+        "text": {
+          "tr": "Karakterler, arayüz, asset’ler, 3D harita ve mağaza görselleri: tek bir antik dünya.",
+          "en": "Characters, interface, assets, a 3D map and store visuals: one ancient world."
+        },
+        "note": {
+          "tr": "Asteri Game Studio · Android ve iOS",
+          "en": "Asteri Game Studio · Android and iOS"
+        },
+        "items": [
+          {
+            "image": "/images/mystic-match/saga/ui-arma-zafer.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/ui-yildiz.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/kahraman-mars.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/grifon.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/ejderha.webp"
+          },
+          {
+            "image": "/images/mystic-match/saga/logo.webp"
+          }
+        ]
+      }
+    ]
+  }
 }

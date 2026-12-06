@@ -111,6 +111,8 @@ export type Project = {
   sceneFont?: string;
   // Varsa sayfa, sahneler yerine tek bir haritada kaydırmalı yürüyüş olarak gösterilir (bkz. TrailData)
   trail?: TrailData;
+  // Varsa sayfa, bir oyunun bölüm haritasında kaydırmalı yürüyüş olarak gösterilir (bkz. SagaData)
+  saga?: SagaData;
 };
 
 export type Area = 'design' | 'build' | 'automate';
@@ -349,3 +351,45 @@ export type Play = {
 export type AreaItem = { key: Area; title: string; text: Text };
 export type Step = { title: Text; text: Text };
 export const play = playData as Play;
+
+// Bölüm haritası motoru (src/components/saga/Saga.tsx): arka planda oyunun kendi haritası, kaydırdıkça savaşçı
+// patikada ilerler; her bölümde (stop) haritanın üstüne o bölümün ekranı açılır.
+export type SagaKind = 'cover' | 'guild' | 'match' | 'arsenal' | 'arena' | 'armor' | 'pets' | 'build' | 'kit' | 'store' | 'victory';
+
+export type SagaItem = { image?: string; label?: Text; text?: Text; code?: string };
+
+export type SagaStop = {
+  kind: SagaKind;
+  // Bölümün haritadaki yüksekliği (harita görselinin pikseli)
+  at: number;
+  // Bölüm ekranının ve ondan önceki yürüyüşün kaydırma uzunluğu (vh)
+  length: number;
+  walk?: number;
+  flag?: Text;
+  kicker?: Text;
+  title: Text;
+  text?: Text;
+  note?: Text;
+  // Bölüm ilerlemesinde (0-1) ekran içindeki adımların başladığı yerler
+  steps?: number[];
+  messages?: Text[];
+  colors?: string[];
+  // Anlamı bölümün türüne göre değişir (bkz. src/components/saga/Screens.tsx)
+  items: SagaItem[];
+};
+
+export type SagaData = {
+  label: Text;
+  level: Text;
+  skip: Text;
+  logo: string;
+  arena: string;
+  map: { image: string; width: number; height: number };
+  // Aşağıdan yukarı patika noktaları (harita pikseli)
+  path: number[][];
+  // [başlangıç, zırh bölümünden sonrası]
+  heroes: string[];
+  // Yoldaşlar bölümünden sonra savaşçının peşinden gelen evcil hayvanlar
+  pets: string[];
+  stops: SagaStop[];
+};

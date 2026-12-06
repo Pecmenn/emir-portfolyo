@@ -4,6 +4,7 @@ import { projects, site, ui, type CaseStudy, type GalleryBlock, type Project as 
 import AutoVideo from '../components/AutoVideo';
 import { RevealImage } from '../components/Reveal';
 import { Magnetic, Roll } from '../components/Roll';
+import Saga from '../components/saga/Saga';
 import Scenes from '../components/Scenes';
 import Trail from '../components/Trail';
 import { AREA_LABEL } from '../components/WorkCard';
@@ -399,6 +400,16 @@ function ProjectPage({ project, next }: { project: ProjectType; next: ProjectTyp
   const { t } = useLang();
   usePageMeta(`${project.title} — ${t(project.discipline)} · ${site.name}`, t(project.summary));
   let chapter = 0;
+
+  if (project.saga)
+    return (
+      <main id="main" tabIndex={-1} key={project.slug} className="outline-none">
+        <Intro project={project} bare />
+        <Saga data={project.saga} font={project.sceneFont} />
+        <NextProject project={next} />
+        <ContactStrip />
+      </main>
+    );
 
   if (project.trail)
     return (
